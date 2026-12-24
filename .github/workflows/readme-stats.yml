@@ -17,6 +17,7 @@ jobs:
   snake:
     name: Snake Animation
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Generate contribution snake
         uses: Platane/snk/svg-only@v3
@@ -35,17 +36,30 @@ jobs:
 
   # ─────────────────────────────────────────────────────────────
   # JOB 2 — GitHub Stats SVG → stats-output branch
-  # Fetches directly from shion.dev API using curl (no broken actions)
+  # Fetches from primary with fallback, validates SVG before push
   # ─────────────────────────────────────────────────────────────
   stats:
     name: Stats SVG
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - name: Fetch stats SVG
+      - name: Fetch and validate stats SVG
         run: |
           mkdir -p dist
-          curl -L -o dist/stats.svg \
-            "https://github-readme-stats.shion.dev/api?username=akshay26-ui&theme=chartreuse-dark&hide_border=true&include_all_commits=true&count_private=true&show_icons=true"
+          ok=0
+          for url in \
+            "https://github-readme-stats-fast.vercel.app/api?username=akshay26-ui&theme=chartreuse-dark&hide_border=true&include_all_commits=true&show_icons=true" \
+            "https://github-readme-stats-salesp07.vercel.app/api?username=akshay26-ui&theme=chartreuse-dark&hide_border=true&include_all_commits=true&show_icons=true"; do
+            if curl -fsSL --retry 2 --max-time 30 -o dist/stats.svg "$url" \
+              && grep -q '<svg' dist/stats.svg \
+              && ! grep -qi 'something went wrong' dist/stats.svg; then
+              echo "Fetched valid stats.svg from $url"
+              ok=1
+              break
+            fi
+            echo "Failed or invalid SVG from $url"
+          done
+          test "$ok" -eq 1 || { echo "All stats SVG sources failed; aborting publish to keep existing SVG."; exit 1; }
 
       - name: Push to stats-output branch
         uses: peaceiris/actions-gh-pages@v3
@@ -61,12 +75,25 @@ jobs:
   languages:
     name: Languages SVG
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - name: Fetch languages SVG
+      - name: Fetch and validate languages SVG
         run: |
           mkdir -p dist
-          curl -L -o dist/languages.svg \
-            "https://github-readme-stats.shion.dev/api/top-langs/?username=akshay26-ui&theme=chartreuse-dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact"
+          ok=0
+          for url in \
+            "https://github-readme-stats-fast.vercel.app/api/top-langs/?username=akshay26-ui&theme=chartreuse-dark&hide_border=true&layout=compact" \
+            "https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=akshay26-ui&theme=chartreuse-dark&hide_border=true&layout=compact"; do
+            if curl -fsSL --retry 2 --max-time 30 -o dist/languages.svg "$url" \
+              && grep -q '<svg' dist/languages.svg \
+              && ! grep -qi 'something went wrong' dist/languages.svg; then
+              echo "Fetched valid languages.svg from $url"
+              ok=1
+              break
+            fi
+            echo "Failed or invalid SVG from $url"
+          done
+          test "$ok" -eq 1 || { echo "All languages SVG sources failed; aborting publish to keep existing SVG."; exit 1; }
 
       - name: Push to languages-output branch
         uses: peaceiris/actions-gh-pages@v3

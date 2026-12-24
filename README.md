@@ -98,7 +98,7 @@ Open to collaborations, open source, and projects that push the boundary of web 
   </tr>
   <tr>
     <td align="center"><img src="https://img.shields.io/badge/Building-AI_Productivity_Tools-7fff00?style=for-the-badge&labelColor=000000" alt="AI"/></td>
-    <td><span style="font-size:12.5px, align:center" "><strong>n8n Automation Workflows</strong></span></td>
+    <td><span style="font-size:12.5px"><strong>n8n Automation Workflows</strong></span></td>
   </tr>
   <tr>
     <td align="center"><img src="https://img.shields.io/badge/Designing-Modern_UI_Systems-7fff00?style=for-the-badge&labelColor=000000" alt="Designing"/></td>
@@ -215,7 +215,7 @@ Open to collaborations, open source, and projects that push the boundary of web 
 <br/>
 
 <div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=akshay26-ui&bg_color=000000&color=7fff00&line=7fff00&point=ffffff&area=true&area_color=003300&hide_border=true" alt="GitHub Activity Graph"/>
+  <img width="98%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=akshay26-ui&bg_color=000000&color=7fff00&line=7fff00&point=ffffff&area=true&area_color=003300&hide_border=true" alt="GitHub Activity Graph"/>
 </div>
 
 <br/>
