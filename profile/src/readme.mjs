@@ -7,14 +7,14 @@ const pic = (name, alt, width, extra = "") =>
 
 export const writeReadme = (cfg) => {
   const projRows = [];
-  for (let i = 0; i < cfg.projects.length; i += 3) {
-    const slice = cfg.projects.slice(i, i + 3);
+  for (let i = 0; i < cfg.projects.length; i += 4) {
+    const slice = cfg.projects.slice(i, i + 4);
     projRows.push(
       `<p align="center">${slice
         .map((p, k) => {
           const href = p.live || `https://github.com/${cfg.user.username}/${p.repo}`;
           const num = String(i + k + 1).padStart(2, "0");
-          return `<a href="${href}">${pic(`project-${p.symbol.toLowerCase()}`, `${num} ${p.name} — ${p.tag}`, "33.33%", ' align="top"')}</a>`;
+          return `<a href="${href}">${pic(`project-${p.symbol.toLowerCase()}`, `${num} ${p.name} — ${p.tag}`, "25%", ' align="top"')}</a>`;
         })
         .join("")}</p>`
     );

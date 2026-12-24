@@ -156,6 +156,16 @@
       "description": "Unified campus event calendar with conflict flagging, student enrollment, attendance tracking, and Express + PostgreSQL + Drizzle backend."
     },
     {
+      "symbol": "An",
+      "name": "AsyncNode",
+      "tag": "Workflow",
+      "firstCommit": "2026-06-14",
+      "tools": ["Next.js", "Express"],
+      "label": "contribution",
+      "repo": "asyncnode",
+      "description": "Self-hostable visual workflow automation platform with React Flow, Express 5, Drizzle + PostgreSQL, BullMQ + Redis, and live Socket.IO execution logs."
+    },
+    {
       "symbol": "Ir",
       "name": "IndiaRun",
       "tag": "AI",
@@ -184,20 +194,18 @@
       "live": "https://collabryd.vercel.app",
       "repo": "Collabryd",
       "description": "Campus-first student collaboration and project recruitment Turborepo monorepo with React 19, Express 5, PostgreSQL 18, Drizzle ORM, Argon2id, and Socket.IO."
+    },
+    {
+      "symbol": "Cp",
+      "name": "CampusPulse",
+      "tag": "Ordering",
+      "firstCommit": "2026-12-22",
+      "tools": ["Next.js", "Express"],
+      "repo": "swiggy_foodforthought",
+      "description": "Full-stack campus group food-ordering monorepo with Next.js 16, Express 5, PostgreSQL, Drizzle ORM, Socket.IO, and shared Zod contracts."
     }
   ],
   "extraProjects": [
-    {
-      "name": "AsyncNode",
-      "label": "contribution",
-      "repo": "asyncnode",
-      "description": "Self-hostable visual workflow automation platform with React Flow, Express 5, Drizzle + PostgreSQL, BullMQ + Redis, and live Socket.IO execution logs."
-    },
-    {
-      "name": "CampusPulse",
-      "repo": "swiggy_foodforthought",
-      "description": "Full-stack campus group food-ordering monorepo with Next.js 16, Express 5, PostgreSQL, Drizzle ORM, Socket.IO, and shared Zod contracts."
-    },
     {
       "name": "Museum Art Explorer",
       "live": "https://museum-art-explorer-gamma.vercel.app",
