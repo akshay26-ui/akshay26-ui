@@ -128,17 +128,21 @@
       "symbol": "Hp",
       "name": "HPCL Intel",
       "tag": "Sales AI",
+      "type": "team",
+      "role": "Frontend and data scraping",
       "award": true,
       "firstCommit": "2026-02-25",
       "tools": ["React", "Express"],
       "live": "https://intimidator-8u3j.vercel.app",
       "repo": "Intimidators",
-      "description": "3rd place, HPCL Productathon (IIT Roorkee E-Summit). AI-powered sales intelligence and lead prioritization platform using web scraping, tenders, and public market signals."
+      "description": "HPCL Productathon (IIT Roorkee E-Summit). AI-powered sales intelligence and lead prioritization platform using web scraping, tenders, and public market signals."
     },
     {
       "symbol": "Ca",
       "name": "Chai Adda",
       "tag": "Food",
+      "type": "team",
+      "role": "Full-stack developer",
       "firstCommit": "2026-04-22",
       "tools": ["React", "Tailwind"],
       "live": "https://chai-adda-solution.vercel.app",
@@ -149,6 +153,8 @@
       "symbol": "Rs",
       "name": "RishiSphere",
       "tag": "Events",
+      "type": "team",
+      "role": "Frontend developer",
       "firstCommit": "2026-05-06",
       "tools": ["React", "Postgres"],
       "live": "https://rishi-sphere.vercel.app",
@@ -159,9 +165,10 @@
       "symbol": "An",
       "name": "AsyncNode",
       "tag": "Workflow",
+      "type": "contribution",
+      "role": "Frontend engineer",
       "firstCommit": "2026-06-14",
       "tools": ["Next.js", "Express"],
-      "label": "contribution",
       "repo": "asyncnode",
       "description": "Self-hostable visual workflow automation platform with React Flow, Express 5, Drizzle + PostgreSQL, BullMQ + Redis, and live Socket.IO execution logs."
     },
@@ -169,6 +176,8 @@
       "symbol": "Ir",
       "name": "IndiaRun",
       "tag": "AI",
+      "type": "team",
+      "role": "Frontend developer",
       "firstCommit": "2026-07-01",
       "tools": ["Next.js", "FastAPI"],
       "live": "https://indiarun.vercel.app",
@@ -179,6 +188,8 @@
       "symbol": "Ur",
       "name": "Udyog Radar",
       "tag": "B2B",
+      "type": "team",
+      "role": "Frontend developer",
       "firstCommit": "2026-07-05",
       "tools": ["Next.js", "TypeScript"],
       "live": "https://nst-sharktank.vercel.app",
@@ -189,6 +200,8 @@
       "symbol": "Cb",
       "name": "Collabyrd",
       "tag": "Teams",
+      "type": "team",
+      "role": "Frontend developer",
       "firstCommit": "2026-10-06",
       "tools": ["React", "Express"],
       "live": "https://collabryd.vercel.app",
@@ -199,6 +212,8 @@
       "symbol": "Cp",
       "name": "CampusPulse",
       "tag": "Ordering",
+      "type": "team",
+      "role": "Frontend developer",
       "firstCommit": "2026-12-22",
       "tools": ["Next.js", "Express"],
       "repo": "swiggy_foodforthought",
@@ -208,14 +223,16 @@
   "extraProjects": [
     {
       "name": "Museum Art Explorer",
+      "type": "solo",
       "live": "https://museum-art-explorer-gamma.vercel.app",
       "repo": "museum-art-explorer",
       "description": "Search, filter, and bookmark artworks across 470,000+ pieces via the Metropolitan Museum of Art public API."
     },
     {
       "name": "Tradiant",
+      "type": "solo",
       "repo": "Tradiant",
-      "description": "Multi-page HTML/CSS personal finance capstone (live Vercel deployment currently returns 404)."
+      "description": "Multi-page HTML/CSS personal finance capstone."
     }
   ],
   "links": [

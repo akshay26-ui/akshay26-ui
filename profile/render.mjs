@@ -2,9 +2,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { loadData, outDir, root } from "./src/util.mjs";
 import { renderHeader } from "./src/header.mjs";
-import { renderAbout } from "./src/about.mjs";
-import { renderStack } from "./src/stack.mjs";
-import { renderProject, renderProjectHeading } from "./src/projects.mjs";
+import { renderAbout, renderAboutMob } from "./src/about.mjs";
+import { renderStack, renderStackMob } from "./src/stack.mjs";
+import { renderProject, renderProjectHeading, renderProjectMob } from "./src/projects.mjs";
 import { renderStats } from "./src/stats.mjs";
 import { renderLanguages } from "./src/languages.mjs";
 import { renderStreak } from "./src/streak.mjs";
@@ -33,11 +33,16 @@ const main = async () => {
       continue;
     }
     await renderAbout(mode, cfg);
+    await renderAboutMob(mode, cfg);
     await renderStack(mode, cfg);
+    await renderStackMob(mode, cfg);
     await renderProjectHeading(mode, cfg);
-    for (let i = 0; i < cfg.projects.length; i++) await renderProject(mode, cfg.projects[i], i);
-    await renderStats(mode, data);
-    await renderLanguages(mode, data);
+    for (let i = 0; i < cfg.projects.length; i++) {
+      await renderProject(mode, cfg.projects[i], i);
+      await renderProjectMob(mode, cfg.projects[i], i);
+    }
+    await renderStats(mode, data, cfg);
+    await renderLanguages(mode, data, cfg);
     await renderStreak(mode, data);
     for (let i = 0; i < cfg.links.length; i++) await renderLink(mode, cfg.links[i], i);
     await renderFooter(mode);

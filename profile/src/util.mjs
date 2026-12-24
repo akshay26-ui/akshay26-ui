@@ -142,10 +142,11 @@ export const sampleData = (endDate = "2026-12-24") => {
     window: "sample window",
     stats: { commits: 240, prs: 18, issues: 7, stars: 12, repos: 8 },
     languages: [
-      { name: "JavaScript", size: 42 },
-      { name: "TypeScript", size: 28 },
-      { name: "CSS", size: 18 },
-      { name: "HTML", size: 12 }
+      { name: "JavaScript", size: 58 },
+      { name: "TypeScript", size: 34 },
+      { name: "CSS", size: 4 },
+      { name: "Python", size: 3 },
+      { name: "Other", size: 1 }
     ],
     totalContributions: days.reduce((s, d) => s + d.contributionCount, 0),
     days
@@ -158,9 +159,6 @@ export const validData = (d) =>
   d.stats &&
   typeof d.stats.commits === "number" &&
   typeof d.stats.prs === "number" &&
-  typeof d.stats.issues === "number" &&
-  typeof d.stats.stars === "number" &&
-  typeof d.stats.repos === "number" &&
   Array.isArray(d.languages) &&
   Array.isArray(d.days) &&
   d.days.length > 0;

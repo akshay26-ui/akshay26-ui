@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 286" width="320" height="286" role="img" aria-label="07 Collabyrd">
+<style>@font-face{font-family:JM;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAASMABAAAAAACPgAAAQzAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAdBEICoZkhU8LGAABNgIkAxgEIAWEJgcgDAcbNwcjEXZzUFpO9lcJ3GHcW4zZHdHWRMsqiIh6p+i8Eco/56mFzpXqd7cMxsN/dv3/PtU9s+Z2PUD+cjb3wwoiMHRGhnL20P8A/tnnf81NNCEq55sjd0NMPrd/20dUM54hm4YiGj2RNCQeAQBht89ByHGbUHDYZlHkTx1TF00Drccl2GzGw4jGDqqwAc2og1poA9nNRpE8IN0wdkFLPBCBNoAkCUmoaQiBSh99xJJla7ZoKOGcIFAZZpjUcGqn8w9efqF20KVemXakt6iRbo0cWM26xz6TYgGJFiZ7+AurFuFpJrimOH02FKdjzADx1P+CNCx9zQA1ITQkdJEwRLrq+InLAycvP3h+tBe6KBVCig4gkCDq6S2kHaQ/IKFAF4VgkOwA2qeDQmmC6RY75IjzXeRS15yTCpaDj2mcecbTHvGQB9xVwEwhzqk9XPbtbuhA9CKOA0pASE+ED4VnQN/cvZ3iad+pXbd2fIU2LQdvfZ9H0Vpf5NvyM1XrrW7dUvOkIz1yMz7d2iQO5sk5WlelbfSoWi0kVVGNbsa2pYqobhXNeZC0GlmpatmWPKKVSTVCnD8iBHckeVQnjcrbIpdjFLaQtd1MahVty6bmbHWoEFOKtU3KtSwvmE1RVV0ibd2+L+98JHs+Vr135xM7VKThiAKSzNsXDYq7+v9UU/J5lSraKrwaU6faaV09m8Dp6ux0appA6+u4URpSVA+VSPVSlECNJuuBQIt+1SWgIrugqYxfwCJNcVFFuYOqnIGqOthtLe0ZqHc1mCvSgmoYlonh5sJfQiOyRZVqS142d+GLBp9HNqSTfhdcXraliO8Ay/V8x2gTXkYv0mU4Vk4tUuWiP3WhtaN+GfAdRQOY/aSTGyPPg8hX7NFSkt5Bn453X1Y0rsmPictnjnc64iL9g/23O0QxqlThCIR5VlcvSGAKm7wAgepmsjDHPANJooeZp3tFteG9KCCvwloxtwK2gMipAAbhRAZTLtraz368US5Az16HJNrCr9Zb5zmteopRp9kYHWANrA7YmLR0AaenNtEvpIF8oY146tIvxd+fso+KEW0q4WfjyPtH7z+PDQJpWrn2g7jD+9vP+b9RFD/hm49f3IBvvv7wnyYg7S5+CXUJBD9dnXY0YN6xhmCKo/In2WWFGdZaprdl9hlmiTkC2T00vER9iK2QcOdbKUTZgrf4MQGhj7dB0vAWKExzIygNcwDU9LKMXDfEIIqgjW6gruEt0F4b1WF2UO2wqa0FtGZ0g2bEl0Fks3dnwm62E6DWrpy21rY4tq3ZWgo7uxA+VyAZTxLEQFUgRwXmd5UYuYz1KlxQoJU/fS7X1j7QeRTuxmS4YwksLkBgJRu05HdyfyPkh7ZK7um2t3V2kkVOOaq7vcuAYTbUeL6ehni+rQVboFrsiPYoqcnZOUiKROxrcW5mp7wD) format("woff2")}
+.card{fill:#0B140C;stroke:#1E361B;stroke-width:2}
+.no{font:700 34px JM,monospace;fill:#8BA38C}
+.sy{font:700 118px JM,monospace;fill:#7FFF00}
+.nm{font:700 36px JM,monospace;fill:#EEF7EC}
+.wr{animation:pt .5s cubic-bezier(0.23,1,0.32,1) both;animation-delay:0.36s;transform-origin:162.5px 143px}
+@keyframes pt{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.wr{animation:none!important}}
+</style>
+<g class="wr">
+<rect class="card" x="11.5" y="1.5" width="302" height="283" rx="12"/>
+<text class="no" x="28" y="46">07</text>
+<text class="sy" x="162.5" y="168" text-anchor="middle">Cb</text>
+<text class="nm" x="162.5" y="242" text-anchor="middle">Collabyrd</text>
+</g>
+</svg>

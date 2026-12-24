@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 286" width="320" height="286" role="img" aria-label="03 RishiSphere">
+<style>@font-face{font-family:JM;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAVAABAAAAAACgwAAATlAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiYbHhxaBmA/U1RBVEwAZBEICogghmcLHgABNgIkAzgEIAWEJgcgDAcbGwhRlDBOMtnXB9wctA6WhoiwYCjBO+kcooCefmqTfMV3VEGrN77OvRVHuBUPPWu0P7N7ohoPPBFdE1U0ErpYUktE0RJ4RDyat5Of+tPe5JczSQryK6mgH3OVLoSTdIRwar03H5dCvfuUrcbFgfv6v8y/cAoAAOrcSumkBAxgWjWI8tn/ANuw8zU7/4f7pf53UUCHnQJnfBhRHFXL1gENZJ5BWRiF07PhDtf2ogLcTOpK4AEC9YAQaoUQePrwbLX6JULLV3YNQZAS5tCA9GINRMDJqSe4LCBFbN/amQq7l8FVfRw6qjRBEH9buUI1tVIK7gpl7s4XivJ47gbW7Rx7MNWBpEanHPZcuwBumM8507OLVDeOwmHo+ocVcjLXMcxfCNUS7R4y/qBje3UuhP1PMKEmoZ2fQsholgF5nKjMF+RukD/4Yin4qHEtqDg2A82AOm4+1iA1PRvn94IB0CGOv3XhmisuOF/oZELMqQmp0dn6gWYQa0DcQjfQHkJaMlWP6hslFOLSTX8JLojHMThWGl0ULhWniok/OYgluNvG8QQWUd4hD22/GAsHlpfTyTakwSkb8clo+18JYRj/Kj+w4cEPE5kX0WwIOHAJEsO2IgdXAlnsSVRueKBR4k9giJRthyMAU9/WRRChMJKICAw3XpILqRkiuBvl4WGYPLiAOKhbNQa2zodRoBZOSSbnhRjzbQtF0SR4QTFs5BIraIyjjF65xZGDC0iZQ7bV6IEXaHuSgw4bnpmYolWgG6NRMZLAEFJwsjH8TV3r/9oNfOVcQ1ubefkYe2g+bTz9mIF/zHJPeAMUBXea6Yopqa+ojimTvS7Mur5xMHo4asreXyOf1NAths0mmPQV2Fh6Oj97l2EkZiRq0jZYUzljZKEwuEXLl83VH6gvm9PyLc2ay49RDuZUbJLnVxk3S1o2DUU0JZdPyWS+8qifCLrXffdEuvTEpp7O5v4546TeN8XwJcWt3Bh0OV413rCn3LvtgK6765v0ic/+uHrNQaV97nRd4Uw/W9aUXq7xWRK1g1RRpaPcAW60tGSMPcCOwUy2R5/SO95/zZ5xtVnI3ZnC60vpdn4MooNqp3O4lhRf3P/swuKFlKRtVxuDp8Wj7R3d2iF19pS5n2ryZd3JyC6wJCfGD7cEC5Kprs4+05gBCoJbtXyZ0FDRkK/Q8q1tmrCzxcj9YCqYH1xdzn5Oak5OZocgD5k0L6xjy6fr5uk9HOctLac93ID94qk44zn792e5Jp9dKK8rn9azULA9+0Fa2oPstliznBRAsrSh9dzVH9aDnCrC15sg5NJy4P6nydmQZf+rqeITvHl1j7zTv3755yopJosvUilB4HCcuRsgvGUZSJdszN0mcuiCcmiBblyX7g4z0AhN/6kSeC00OqfaA5U8z1ZI1DmuEGUNXvh4MkO/d8xU7QWzsNQeZmnSHLNCrxZGpXHpQkG9Tmalai+YTerV3qwZxlZWZgKLdi4CEz2lUdf3Glo6Lh3UXBo4CPQsnLpZWVgVaWBlojJCzcFJ/7VfqRjFGDSa0pGa4lIH465+pQ4NKiXqwtHzH9jIymYjhy1qzSylYyjV0AvUY9Aw1MeRpg3UlLSheu41rWPlwLLk8gy52G7tFUqU0NKD/XNTKKZkZVYiYbYlNobzUDrV5sIAofRJc1t5CgAA) format("woff2")}
+.card{fill:#F2F8F0;stroke:#C4DCC0;stroke-width:2}
+.no{font:700 34px JM,monospace;fill:#4B614D}
+.sy{font:700 118px JM,monospace;fill:#2E7D00}
+.nm{font:700 36px JM,monospace;fill:#132215}
+.wr{animation:pt .5s cubic-bezier(0.23,1,0.32,1) both;animation-delay:0.12s;transform-origin:162.5px 143px}
+@keyframes pt{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.wr{animation:none!important}}
+</style>
+<g class="wr">
+<rect class="card" x="11.5" y="1.5" width="302" height="283" rx="12"/>
+<text class="no" x="28" y="46">03</text>
+<text class="sy" x="162.5" y="168" text-anchor="middle">Rs</text>
+<text class="nm" x="162.5" y="242" text-anchor="middle">RishiSphere</text>
+</g>
+</svg>

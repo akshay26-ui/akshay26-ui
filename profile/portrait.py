@@ -27,6 +27,8 @@ KT = [
 
 DARK_COL = "#7FFF00"
 LIGHT_COL = "#2E7D00"
+EASE_MORPH = ".77 0 .18 1"
+EASE_HOLD = "0 0 1 1"
 
 
 def crop_head_shoulders(path):
@@ -49,7 +51,7 @@ def segment_subject(rgb):
     arr = np.asarray(rgb)
     bgr = cv2.cvtColor(arr, cv2.COLOR_RGB2BGR)
     hsv = cv2.cvtColor(arr, cv2.COLOR_RGB2HSV)
-    h, s, v = hsv[:, :, 0], hsv[:, :, 1], hsv[:, :, 2]
+    h, s = hsv[:, :, 0], hsv[:, :, 1]
     r = arr[:, :, 0].astype(np.int16)
     g = arr[:, :, 1].astype(np.int16)
     b = arr[:, :, 2].astype(np.int16)
@@ -80,8 +82,7 @@ def segment_subject(rgb):
         fg = lab == sizes.argmax()
     er = binary_erosion(fg, structure=np.ones((3, 3)))
     rim = fg & ~er & (gexc > 12)
-    fg = fg & ~rim
-    return fg
+    return fg & ~rim
 
 
 def preprocess(rgb, fg):
@@ -162,20 +163,35 @@ def fmt_kt(v):
     return f"{v:.3f}".lstrip("0").rstrip("0")
 
 
+def sample_face_pts(dots, lum, target, rng):
+    ys, xs = np.where(dots > 0)
+    gx = cv2.Sobel(lum, cv2.CV_32F, 1, 0, ksize=3)
+    gy = cv2.Sobel(lum, cv2.CV_32F, 0, 1, ksize=3)
+    grad = np.hypot(gx, gy)[ys, xs]
+    in_head = ((xs - W * 0.5) / (W * 0.25)) ** 2 + ((ys - H * 0.30) / (H * 0.24)) ** 2 < 1.0
+    w = 1.0 + 2.5 * (grad / max(1e-6, grad.max())) + np.where(in_head, 2.2, 0.4)
+    prob = w / w.sum()
+    idx = rng.choice(len(xs), size=target, replace=len(xs) < target, p=prob)
+    return np.column_stack((xs[idx], ys[idx])).astype(np.float32)
+
+
 def sample_logo_pts(mask_path, target, rng):
     im = Image.open(mask_path).convert("RGBA")
     if im.size != (W, H):
         im = im.resize((W, H), Image.Resampling.LANCZOS)
     a = np.asarray(im)[:, :, 3]
-    ys, xs = np.where(a > 96)
-    pts = np.column_stack((xs, ys)).astype(np.float32)
-    if len(pts) > target:
-        idx = rng.choice(len(pts), size=target, replace=False)
-        pts = pts[idx]
-    elif len(pts) < target:
-        extra = rng.choice(len(pts), size=target - len(pts), replace=True)
-        pts = np.vstack([pts, pts[extra]])
-    return pts
+    fg = a > 96
+    er = binary_erosion(fg, structure=np.ones((3, 3)))
+    edge = fg & ~er
+    eys, exs = np.where(edge)
+    fys, fxs = np.where(fg)
+    edge_pts = np.column_stack((exs, eys)).astype(np.float32)
+    fill_pts = np.column_stack((fxs, fys)).astype(np.float32)
+    n_edge = min(len(edge_pts), int(round(target * 0.65)))
+    n_fill = target - n_edge
+    ei = rng.choice(len(edge_pts), size=n_edge, replace=len(edge_pts) < n_edge)
+    fi = rng.choice(len(fill_pts), size=n_fill, replace=len(fill_pts) < n_fill)
+    return np.vstack([edge_pts[ei], fill_pts[fi]])
 
 
 def match_ot(a, b):
@@ -216,15 +232,14 @@ def boundary_metric(band_map, dots):
     return float((hs.sum() + vs.sum()) / max(1, int(hb.sum() + vb.sum())))
 
 
-def build_fragment(mode, dots, logos, masks_dir, seed):
+def build_fragment(mode, dots, lum, logos, masks_dir, seed):
     rng = np.random.default_rng(seed)
     col = DARK_COL if mode == "dark" else LIGHT_COL
     runs = runs_from_mask(dots)
     still_d = runs_to_d(runs)
 
-    ys_all, xs_all = np.where(dots > 0)
-    chunks = [(int(x), int(y), 1) for x, y in zip(xs_all, ys_all)]
-
+    ys, xs = np.where(dots > 0)
+    chunks = [(int(x), int(y), 1) for x, y in zip(xs, ys)]
     n_intro = 60
     intro_groups = [[] for _ in range(n_intro)]
     perm = rng.permutation(len(chunks))
@@ -245,13 +260,12 @@ def build_fragment(mode, dots, logos, masks_dir, seed):
             f"</path>"
         )
 
-    ys, xs = ys_all, xs_all
     total_dots = len(xs)
-    p0 = sample_logo_pts(masks_dir / f"{logos[0]}.png", 900, rng)
-    p1 = sample_logo_pts(masks_dir / f"{logos[1]}.png", 900, rng)
-    p2 = sample_logo_pts(masks_dir / f"{logos[2]}.png", 900, rng)
-    q1 = match_ot(p0, p1)
-    q2 = match_ot(q1, p2)
+    n_trav = 900
+    pf = sample_face_pts(dots, lum, n_trav, rng)
+    p0 = match_ot(pf, sample_logo_pts(masks_dir / f"{logos[0]}.png", n_trav, rng))
+    q1 = match_ot(p0, sample_logo_pts(masks_dir / f"{logos[1]}.png", n_trav, rng))
+    q2 = match_ot(q1, sample_logo_pts(masks_dir / f"{logos[2]}.png", n_trav, rng))
 
     cx = float(p0[:, 0].mean())
     cy = float(p0[:, 1].mean())
@@ -277,29 +291,34 @@ def build_fragment(mode, dots, logos, masks_dir, seed):
         band_off[bi] = (float(dx[idx].mean()), float(dy[idx].mean()))
 
     kt_band = ";".join(fmt_kt(KT[k]) for k in (0, 1, 2, 7, 8))
+    ks_band = f"{EASE_HOLD};{EASE_MORPH};{EASE_HOLD};{EASE_MORPH}"
     band_els = []
     for bi, gd in band_runs.items():
         mx, my = fmt_num(band_off[bi][0]), fmt_num(band_off[bi][1])
         band_els.append(
             f'<path d="{gd}">'
-            f'<animateTransform attributeName="transform" type="translate" values="0 0;0 0;{mx} {my};{mx} {my};0 0" keyTimes="{kt_band}" dur="{T_LOOP:.1f}s" begin="3.2s" repeatCount="indefinite"/>'
-            f'<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="{kt_band}" dur="{T_LOOP:.1f}s" begin="3.2s" repeatCount="indefinite"/>'
+            f'<animateTransform attributeName="transform" type="translate" values="0 0;0 0;{mx} {my};{mx} {my};0 0" keyTimes="{kt_band}" calcMode="spline" keySplines="{ks_band}" dur="{T_LOOP:.1f}s" begin="3.2s" repeatCount="indefinite"/>'
+            f'<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="{kt_band}" calcMode="spline" keySplines="{ks_band}" dur="{T_LOOP:.1f}s" begin="3.2s" repeatCount="indefinite"/>'
             f"</path>"
         )
 
     kt_tr = ";".join(fmt_kt(k) for k in KT)
+    ks_tr = ";".join([EASE_HOLD, EASE_MORPH, EASE_HOLD, EASE_MORPH, EASE_HOLD, EASE_MORPH, EASE_HOLD, EASE_MORPH])
     trav_els = []
-    for i in range(900):
+    for i in range(n_trav):
+        fx, fy = int(round(float(pf[i, 0]))), int(round(float(pf[i, 1])))
         x0, y0 = int(round(float(p0[i, 0]))), int(round(float(p0[i, 1])))
         x1, y1 = int(round(float(q1[i, 0]))), int(round(float(q1[i, 1])))
         x2, y2 = int(round(float(q2[i, 0]))), int(round(float(q2[i, 1])))
         trav_els.append(
             f'<rect width="2.4" height="2.4">'
-            f'<animateTransform attributeName="transform" type="translate" values="{x0} {y0};{x0} {y0};{x0} {y0};{x0} {y0};{x1} {y1};{x1} {y1};{x2} {y2};{x2} {y2};{x0} {y0}" keyTimes="{kt_tr}" dur="{T_LOOP:.1f}s" begin="3.2s" repeatCount="indefinite"/>'
+            f'<animateTransform attributeName="transform" type="translate" values="{fx} {fy};{fx} {fy};{x0} {y0};{x0} {y0};{x1} {y1};{x1} {y1};{x2} {y2};{x2} {y2};{fx} {fy}" keyTimes="{kt_tr}" calcMode="spline" keySplines="{ks_tr}" dur="{T_LOOP:.1f}s" begin="3.2s" repeatCount="indefinite"/>'
             f"</rect>"
         )
 
-    kt_tr_op = ";".join(fmt_kt(KT[k]) for k in (0, 1, 2, 7, 8))
+    op_t1 = fmt_kt(KT[1] + 0.018)
+    op_t8 = fmt_kt(KT[8] - 0.018)
+    kt_tr_op = f"0;{fmt_kt(KT[1])};{op_t1};{op_t8};1"
     frag = (
         f'<g shape-rendering="crispEdges">'
         f'<g class="pst" stroke="{col}" stroke-width="1" fill="none" transform="translate(0,0.5)"><path d="{still_d}"/></g>'
@@ -341,7 +360,7 @@ def main():
     for mode, invert, seed in [("dark", False, 42), ("light", True, 43)]:
         dots = dither_fs(lum, fg, invert)
         Image.fromarray((dots * 255).astype(np.uint8)).save(dbg_dir / f"dither-{mode}.png")
-        frag, stats = build_fragment(mode, dots, logos, masks_dir, seed)
+        frag, stats = build_fragment(mode, dots, lum, logos, masks_dir, seed)
         (out_dir / f"portrait-{mode}.svg").write_text(frag, encoding="utf-8")
         print(f"{mode}: {stats}")
     print(f"fg_ratio={fg.mean():.3f}")

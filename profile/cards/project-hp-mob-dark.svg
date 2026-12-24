@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 286" width="320" height="286" role="img" aria-label="01 HPCL Intel">
+<style>@font-face{font-family:JM;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAScABAAAAAACQgAAAQ/AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAgQQRCAqGVIUtCx4AATYCJAMeBCAFhCYHIAwHGysHUZQwziHIvjiwwT1qRTgRQvQgYigpqbHFuGwnSo3hbvXj9ed18P+11nvu61nq/kAozA9KIIekUnFxiZypipoNEEjE8swyCvn/96+8K3Hw3gjeP1aMFmxzUhOVa7BLiS7tgmB536WlknE3mthAYf0P0A47Ev7/e6d/N+xz2sWmUMbZGBv/AOlRa1Ed7yQY0FocbnrYAgm0k1ni1qC7rM0BfK6eBAElAIBhiDzC4xECPC3G1YwZp7VCMxHA/70ABHj6LKqtebd3iXIWOgHajItslr0kA5YSCWCytlwLoIYQMCgQWIo/7aQBYB8dyrm9+wDuT816BzV7Xz8G67OfoEMDQuQxoEYt0KN2+ZJ4uQZg6SXSNV2IGvU4hKkCAAQYgLJ2GWwWYO8AGOCAGnUIqFHPMkCDbnXk6UAhoaJlFJGWlVf+gg5kEsrS7+V+ee2i887Yb6cdttuSCMyE/u9VjrqMw1oAlUCloMkAABEAIJUwF+KFw09HtWdLC02+q66hrK+qrD0sTr8+kksePw7Fhw/xyT2f3sHiu6F4XyF+8CBkggUXIu+8BQWQUymuj7J4VArsXWxtBO/NeWJyz/vxOOUpYajs9eagJOdq8Dwzu94uiVF8JagCYXjSWsa8W4J/egkz4JhgWfpIg96G533SKJr4bmkaCzJGwVscAjvyWTffjOaMI2zqzPS1kmuheIX4soRtmhyhPhBHkscxc0vMlzADcSxXRDErIDmKIwhVkABVEYqioyIWEcWg+3lk4c3CETBL9EYE7uyl3UvZ2yAKsXwuSi9XXvG/Ks3ghKUSbiTFUFWHL1TxP4T/4iqsy2M05pboooi5FaPJZVHudkKWJfZBxio3dahDftDaJ51keen0I6yB3zWO041rG0bak7uFjeXJ2ck7BdAtHkzMjkv1GplpK+VJHPFSaaRNBXaC9sHP0vj4y79Sj7WECltXhOt+E2JKXVySlxN1J3eEB8gOfBE7yCQnuoicEDc4HbruK4Urt47e+lT41I3R1QKsKWI0JiFmi5kEHlAoo3KlPIV/UdnUX9hB0ccJ2eQkil6Mph/reb1zdfXKoys2pbdnAQABNhSt3zAeC5Rzv+br3FvA83tHdgA8f3bn08/Re1PmcX+ILAaA4FtHbVaNcrdyCDUExbJZuCnpABnj5cY+TWeNlAUgoIz15DlNtud+DgMCKQ5FBeAybxiIFm/AyHMZHEPOQkSfLcjQRK7N0mNWR1BCHWTJcxnKKcH/RhW0AlPkZBCyVMoIaQkhDhEJMXFlahFlYkWEhKwSnZysnA1iOWlhdhFFJQk5WdOoNlFRUMTItM5NN7b1cXSfGHQ9o8vtfPx6iZy8A4p7sa8sQI5z06w5ItLNCn3GMjQnKSLUNydSQfm43H5F05bH3FWWV8JGQhKTqEUrgjaFzrcXaYZ+SXsUV9QRWPc/ggoQhef1/8yi1QAAAA==) format("woff2")}
+.card{fill:#0B140C;stroke:#E3B341;stroke-width:3}
+.no{font:700 34px JM,monospace;fill:#8BA38C}
+.sy{font:700 118px JM,monospace;fill:#7FFF00}
+.nm{font:700 36px JM,monospace;fill:#EEF7EC}
+.wr{animation:pt .5s cubic-bezier(0.23,1,0.32,1) both;animation-delay:0.00s;transform-origin:152.5px 143px}
+@keyframes pt{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.wr{animation:none!important}}
+</style>
+<g class="wr">
+<rect class="card" x="1.5" y="1.5" width="302" height="283" rx="12"/>
+<text class="no" x="18" y="46">01</text>
+<text class="sy" x="152.5" y="168" text-anchor="middle">Hp</text>
+<text class="nm" x="152.5" y="242" text-anchor="middle">HPCL Intel</text>
+</g>
+</svg>

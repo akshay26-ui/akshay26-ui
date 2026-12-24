@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 286" width="320" height="286" role="img" aria-label="04 AsyncNode">
+<style>@font-face{font-family:JM;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAT8ABAAAAAACWAAAASiAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAbBEICodMhhkLGgABNgIkAxoEIAWEJgcgDAcbewdRlFDOi8h+HtjG5EZhZH1qKmsj6lUxrDC+PLlm/qsQvQfP93Zf577+o+4egdECHCMJmC6kWBoIC4VytrU9NGde2ifCNH2CFAizfgqMeqg3NTn7cghu7ybMNPHAc7a/4xYfyM17ExhdPlwFXB6nnkCgZQJCxMSx1I/mP68Wf+OnptayirYo8ffubRqFCbIb2GY4AJhF7U6BnDZ++yAIMAGAogiNsONECNAFmQLN67hS0MYGsCwABOhirCAsfHXgxIJu0APY0s8W5qs27KBelRbAZn26rMDBCoCCk5BVzN00AcAV0sSif//n4P5TkhQG9Hm3CKpWL4EwzYRwpIAXAohCeNRZgxDQcGFOyBXhpYlGqMANAAhQAElVG6gFoH4AKKABL0QCvDTJB/DQh0hJg7jGh/MIiP0tGKJN3L/BemktWl3WfeuKdcY6aR1BCIUQUOQqUKbH8gNwB6QByBsAsAEARQhFkWauRnInjxBflwDdx8Ml2SW5LdM0yowSPVffU9SZe20h4MxckGFnlJxbWBDNsOmlZ+fnUce+YA9pXVw09s/v1S9N6PumoGVaeU6GGnNze/fNcJWJhCpXgBDRE1vmcvfP6pKZbSn7NfNg7kWOBkqLVnjnVXYGxkiiVqU2Vk5BtVrmSDEhxtknhlOntHbk5LZ5D+Hfk+LcU13f91jxJHsvxlGr9L15+s6Cs/P+5xcDizrrj4VpUAXRAMopb1+HtHaaN2inpc1ZTKkzqukMDBX56MXVxy9aYm/3xDdZ5nMisfeK67bweZdtnWz4nh3ZmtqSqxVGqP3NnkNbg5p3anujcBC7g25Fjo1onXJsMDnNfgk7QZPacO/BD0gN0kN4z72RImhGbgT+E9/4jPcxk09CFXApt9PE/JPUz7ht6pYS3GjUscck1UnMvT0FUkcUYAvdQj4yXtevj4xSSaeZ3Rc2SVZP4ocbZ45ENz0uHaTOHGsPDlLHw78gvJW4bWGKyufQREaHxpbSwuTdHQaiBJvRzciREa2iKUco6AxcIK9rAFzuhAevskrG4f0QuYqEwUiXulWEPpsa/72ytfNjdjr7lNKu61Kw2DyLFF/RukREamr5+eLKpntmakJGb8e6tVyO0Km0g2cvuN8+Zk98LNx7hVCTfcKGsWLbC5sYFvIRhp6gR5hsYzDNMpruQO7gE/gOcT1J76ZpMzOk+LORxaB8dO0Dv+MHku7HjN9svAEAAlRv+1rr3FvmuuRvmvYB4NXMrXMAr15O/fqzxJpVRdonhD0FQPBXyNWygPh/FyDhKAnzUVvERNd+Hg8dxQqqaxAwHcXRfeyhyzQKGPahkdgJaON9QxRBXhIVR21ETY4y0SaGkWgnAJ1gL8oCk4DJh2iPozaiKyb9b+RGB9jFwwXjxhKEcbIxUcDZWFgFseGCUH4YG7cAHg83j20oD6cbcji/ABsPtzmwHbB9+6BszoDNJW/t/Sk21OmFQpk9fSKFh1eM/yu8h4n2EsUc6QCA5/JAhZDfsNjhTOioayFBVh7+TaI1ylVBXgEndu2ysC1+X8g9O0w8XHYvqHb3i5p1RCF7Vg0YQLg/Fqt023YQAA==) format("woff2")}
+.card{fill:#0B140C;stroke:#1E361B;stroke-width:2}
+.no{font:700 34px JM,monospace;fill:#8BA38C}
+.sy{font:700 118px JM,monospace;fill:#7FFF00}
+.nm{font:700 36px JM,monospace;fill:#EEF7EC}
+.wr{animation:pt .5s cubic-bezier(0.23,1,0.32,1) both;animation-delay:0.18s;transform-origin:167.5px 143px}
+@keyframes pt{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.wr{animation:none!important}}
+</style>
+<g class="wr">
+<rect class="card" x="16.5" y="1.5" width="302" height="283" rx="12"/>
+<text class="no" x="33" y="46">04</text>
+<text class="sy" x="167.5" y="168" text-anchor="middle">An</text>
+<text class="nm" x="167.5" y="242" text-anchor="middle">AsyncNode</text>
+</g>
+</svg>

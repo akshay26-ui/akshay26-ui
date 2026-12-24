@@ -1,10 +1,12 @@
 import { dims, motion, palette, type } from "./tokens.mjs";
 import { esc, fontCss, largestRemainder, loopOp, save } from "./util.mjs";
 
-export const renderLanguages = async (mode, d) => {
+export const renderLanguages = async (mode, d, cfg) => {
   const pal = palette[mode];
-  const shades = [pal.greens[3], pal.greens[2], pal.greens[1], pal.greens[0], pal.muted];
-  const tag = d.sample ? "Sample data" : "excl. forks";
+  const shades = pal.langShades;
+  const nRepos = d.langReposCount || cfg.projects.filter((p) => p.type !== "contribution").length;
+  const label = `across ${nRepos} project repos`;
+  const tag = d.sample ? "Sample data" : label;
   const rawSrc = (d.languages || []).filter((l) => l.size > 0);
 
   let list = [];
@@ -46,9 +48,9 @@ export const renderLanguages = async (mode, d) => {
   const legend = list.length
     ? list
         .map((l, i) => {
-          const ly = 104 + i * 44;
+          const ly = 104 + i * 42;
           const nm = l.name.length > 10 ? `${l.name.slice(0, 9)}.` : l.name;
-          return `<rect x="278" y="${ly - 16}" width="18" height="18" rx="${dims.radius}" fill="${shades[i % shades.length]}"/><text class="nm" x="308" y="${ly}">${esc(nm)}</text><text class="pc" x="602" y="${ly}" text-anchor="end">${l.n}%</text>`;
+          return `<rect class="sw" x="278" y="${ly - 16}" width="18" height="18" rx="${dims.radius}" fill="${shades[i % shades.length]}"/><text class="nm" x="308" y="${ly}">${esc(nm)}</text><text class="pc" x="602" y="${ly}" text-anchor="end">${l.n}%</text>`;
         })
         .join("")
     : `<text class="nm" x="288" y="186">No data</text>`;
@@ -58,7 +60,7 @@ export const renderLanguages = async (mode, d) => {
 
   save(
     `languages-${mode}`,
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${dims.half} 332" width="${dims.half}" height="332" role="img" aria-label="Top languages (${esc(tag)})">
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${dims.half} 332" width="${dims.half}" height="332" role="img" aria-label="Top languages ${esc(label)}">
 <style>${fcss}
 .card{fill:${pal.card};stroke:${pal.border};stroke-width:2}
 .lb{font:700 ${type.title}px JM,monospace;fill:${pal.text}}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 286" width="320" height="286" role="img" aria-label="05 IndiaRun">
+<style>@font-face{font-family:JM;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAATMABAAAAAACYwAAARyAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAfBEICocMhWALHgABNgIkAzgEIAWEJgcgDAcbqAdRVFEWkX1ZYBvTh74i3BANNc95Bw3hZ536uvFIFl+ghgYKQrjdcJKesr2Lh+f399/a574PeBzBBKOCcUKHmMUSmMYRwPt7nfq+HZTLIIdI5F8COQYCGZqY+OwC8NitPDPPAbq9W4epV8LF/W5sGYeBe/1f5l/YhlfVpLu90NveeOalDeXJZmcrpZOKwISCwf0+/2EBftlvVR5inXW3dSItk1wSP2LJLIk31hmls+4aChVv1Buh3S7FeIPuFshJb91eoByQZEImFCgQipQKgVLtNkHjJujt0CYHeQBCH4wn2kyuUM7CEsS8OToS8bVUU6yPdRujaWhDIOQmKKYWSoK7QC4tSncUpc1pETB1cqzAZhRIlKhVw7+KKQPgpP4q/fv/IdnfGOoGnXh+SX3SI3TTLIRiCfVE6EW0aeV4GWH1CWlUJdRrkgkpqgECCaIw3SEtAuk9SMhQTyxQr8kqoNEyYoX6wzSsBDEJWUWVx9NfkX/s+l1w2klHHXbAvkItEyJPFXKlS7UD1SDqQcwCmoF6AEKSpDyR6MN3yoQoryrpKGuqLG1srK2t/LjonRKlQx+BiMJmnjclofYQXkLkPIdqCexL06i+hFpFdKwjZmZwDgEjFF9OOi/PIEUrZAINXP9SsOhEkgH1TSAeed0gOcIMYUS4oxg5HGq3B+wBigClC5emkdNINZ5+tuKiDeylh3dKrpeBdZT5XZc+uCgPGKTiJZySeykp+8g6wrcYpl3S58HtTKRQs73Z2/9vZ+8PHwX6+T+Tk3h3mFerM9M3uCvHpJ6OG0n8mpO9wUn4G1vw6C0pV/Qi1bdnuN9mbLQZ6r5QvBxzVurhVbv2elTSAObxoPx8z0JXrx7+hTVWCN8VogXbqEkvf7dZfIqOzjcSm97J95+2NkWruUucmqZdsksyF+iLn+SPClufPS2CoaeR6Ng0atQpLOGUL3HUz2JqRCVzQ7Cnmthq8pg8Rk88I/Sd3ooTNKPBbhiMRK0cdx514B00pcaOo854vQyDoRrDOwR+F79DmDtU6kN5sTIlW2B3sQuyPJv7vVmxZQvXXgvDing91uw8itWUzMmoWLuMnHvRaLrJhW40sXl2RC3b54ZIWlBFGwUYrJ4XUumLnuTH8FIfLShUUbtNbYZpIPXNaovbIaShuZ+ffhaFqoZ9KxZnL+Hx/fMEjx/d/fxrmK22NHstFEog+AE8aRGE+JoukDpemRbxJqCHHaBU1oMBgqCD0d+kBB4JVNql2BWFPM/LJJTZLBO5EtzxYmOGdt+YSbE7zMxQ55g5fYSZBVopGYV66RAKyjUyCxW7w6xSrvTdqhGYIydDkKVRJkhLiHKJSxgzrkwrroxXJEjIKjHIycoZxstJi3GKw6CkffwaEmsEi8FQuskIT1bj9n43Ld5uiUavef5WeZjIqyvaotfMTncIyX6BeAsaImbFKJoUF6VFDqpM0XE5RSx7H89lZXklu1AoYxLQ71VEjIjKyaAktEvZGOonVquXDwuEzBuR37ltAA==) format("woff2")}
+.card{fill:#F2F8F0;stroke:#C4DCC0;stroke-width:2}
+.no{font:700 34px JM,monospace;fill:#4B614D}
+.sy{font:700 118px JM,monospace;fill:#2E7D00}
+.nm{font:700 36px JM,monospace;fill:#132215}
+.wr{animation:pt .5s cubic-bezier(0.23,1,0.32,1) both;animation-delay:0.24s;transform-origin:152.5px 143px}
+@keyframes pt{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.wr{animation:none!important}}
+</style>
+<g class="wr">
+<rect class="card" x="1.5" y="1.5" width="302" height="283" rx="12"/>
+<text class="no" x="18" y="46">05</text>
+<text class="sy" x="152.5" y="168" text-anchor="middle">Ir</text>
+<text class="nm" x="152.5" y="242" text-anchor="middle">IndiaRun</text>
+</g>
+</svg>

@@ -5,6 +5,9 @@ import { esc, root } from "./util.mjs";
 const pic = (name, alt, width, extra = "") =>
   `<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/${name}-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/${name}-light.svg"><img alt="${esc(alt)}" src="./profile/cards/${name}-dark.svg" width="${width}"${extra}></picture>`;
 
+const picMob = (name, alt, width, extra = "") =>
+  `<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./profile/cards/${name}-mob-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./profile/cards/${name}-mob-light.svg"><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/${name}-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/${name}-light.svg"><img alt="${esc(alt)}" src="./profile/cards/${name}-dark.svg" width="${width}"${extra}></picture>`;
+
 export const writeReadme = (cfg) => {
   const projRows = [];
   for (let i = 0; i < cfg.projects.length; i += 4) {
@@ -14,7 +17,7 @@ export const writeReadme = (cfg) => {
         .map((p, k) => {
           const href = p.live || `https://github.com/${cfg.user.username}/${p.repo}`;
           const num = String(i + k + 1).padStart(2, "0");
-          return `<a href="${href}">${pic(`project-${p.symbol.toLowerCase()}`, `${num} ${p.name} — ${p.tag}`, "25%", ' align="top"')}</a>`;
+          return `<a href="${href}">${picMob(`project-${p.symbol.toLowerCase()}`, `${num} ${p.name} — ${p.tag}`, "25%", ' align="top"')}</a>`;
         })
         .join("")}</p>`
     );
@@ -25,8 +28,12 @@ export const writeReadme = (cfg) => {
     .map((p) => {
       const repoUrl = `https://github.com/${cfg.user.username}/${p.repo}`;
       const lnk = p.live ? `[Live](${p.live}) · [Repo](${repoUrl})` : `[Repo](${repoUrl})`;
-      const note = p.label ? ` (${p.label})` : p.award ? " (3rd place)" : "";
-      return `- **${p.name}**${note} — ${p.description} ${lnk}`;
+      const tags = [];
+      if (p.type && p.type !== "solo") tags.push(p.type);
+      if (p.award) tags.push("3rd place");
+      const badge = tags.length ? ` (${tags.join(" · ")})` : "";
+      const role = p.type && p.type !== "solo" && p.role ? ` Role: ${p.role}.` : "";
+      return `- **${p.name}**${badge} —${role} ${p.description} ${lnk}`;
     })
     .join("\n");
 
@@ -34,11 +41,13 @@ export const writeReadme = (cfg) => {
     .map((l) => `<a href="${l.url}">${pic(`links-${l.slug}`, l.label, "25%", ' align="top"')}</a>`)
     .join("");
 
+  const nLangRepos = cfg.projects.filter((p) => p.type !== "contribution").length;
+
   const md = `<p align="center">${pic("header", `${cfg.user.fullName} — ${cfg.user.role}`, "100%")}</p>
 
-<p align="center">${pic("about", `About ${cfg.user.fullName}`, "100%")}</p>
+<p align="center">${picMob("about", `About ${cfg.user.fullName}`, "100%")}</p>
 
-<p align="center">${pic("stack", `Tech stack — ${cfg.stack.reduce((s, g) => s + g.tools.length, 0)} tools`, "100%")}</p>
+<p align="center">${picMob("stack", `Tech stack — ${cfg.stack.reduce((s, g) => s + g.tools.length, 0)} tools`, "100%")}</p>
 
 <p align="center">${pic("project-heading", `Projects — ${cfg.projects.length} builds`, "100%")}</p>
 
@@ -51,7 +60,7 @@ ${detailsList}
 
 </details>
 
-<p align="center">${pic("stats", "GitHub stats", "50%", ' align="top"')}${pic("languages", "Top languages excluding forks", "50%", ' align="top"')}</p>
+<p align="center">${pic("stats", "GitHub stats", "50%", ' align="top"')}${pic("languages", `Top languages across ${nLangRepos} project repos`, "50%", ' align="top"')}</p>
 
 <p align="center">${pic("streak", "Contribution streak", "100%")}</p>
 
