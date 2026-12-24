@@ -3,23 +3,23 @@ import { chrome, esc, fontCss, loopOp, save, sha, wrap } from "./util.mjs";
 
 export const renderAbout = async (mode, cfg) => {
   const pal = palette[mode];
-  const intro = wrap(cfg.about.intro, 56);
+  const intro = wrap(cfg.about.intro, 78);
   const rows = cfg.about.commits.map((c, i) => ({
     ...c,
     hash: sha(`${c.message}:${c.date}`),
     head: i === 0,
-    lines: wrap(c.message, 58)
+    lines: wrap(c.message, 74)
   }));
 
-  let y = 112 + intro.length * 42 + 34;
+  let y = 78 + intro.length * 32 + 28;
   const lineStart = y - 8;
   const nodes = [];
   for (const [i, r] of rows.entries()) {
     nodes.push({ ...r, y, i });
-    y += 42 + r.lines.length * 40 + 26;
+    y += 30 + r.lines.length * 30 + 18;
   }
   const lineEnd = nodes[nodes.length - 1].y - 8;
-  const h = y + 16;
+  const h = y + 10;
   const railLen = Math.max(1, lineEnd - lineStart);
 
   const txt = [
@@ -30,7 +30,7 @@ export const renderAbout = async (mode, cfg) => {
   const fcss = await fontCss(txt, [400, 700]);
 
   const introSvg = intro
-    .map((l, i) => `<text class="in" x="44" y="${108 + i * 42}">${esc(l)}</text>`)
+    .map((l, i) => `<text class="in" x="32" y="${80 + i * 32}">${esc(l)}</text>`)
     .join("");
 
   const animCss = [
@@ -44,13 +44,13 @@ export const renderAbout = async (mode, cfg) => {
   const logSvg = nodes
     .map((n, i) => {
       const node = n.head
-        ? `<rect x="46" y="${n.y - 20}" width="22" height="22" rx="4" fill="${pal.card}" stroke="${pal.greens[3]}" stroke-width="3.5"/>`
-        : `<rect x="46" y="${n.y - 20}" width="22" height="22" rx="4" fill="${pal.greens[3]}"/>`;
-      const ref = n.head ? `<text class="rf" x="262" y="${n.y}">(HEAD -&gt; main)</text>` : "";
+        ? `<rect x="34" y="${n.y - 16}" width="16" height="16" rx="3" fill="${pal.card}" stroke="${pal.greens[3]}" stroke-width="3"/>`
+        : `<rect x="34" y="${n.y - 16}" width="16" height="16" rx="3" fill="${pal.greens[3]}"/>`;
+      const ref = n.head ? `<text class="rf" x="180" y="${n.y}">(HEAD -&gt; main)</text>` : "";
       const msg = n.lines
-        .map((l, k) => `<text class="tx" x="98" y="${n.y + 42 + k * 40}">${esc(l)}</text>`)
+        .map((l, k) => `<text class="tx" x="72" y="${n.y + 30 + k * 30}">${esc(l)}</text>`)
         .join("");
-      return `<g class="a${i}">${node}<text class="ha" x="98" y="${n.y}">${n.hash}</text>${ref}<text class="dt" x="1236" y="${n.y}" text-anchor="end">${esc(n.date)}</text>${msg}</g>`;
+      return `<g class="a${i}">${node}<text class="ha" x="72" y="${n.y}">${n.hash}</text>${ref}<text class="dt" x="1248" y="${n.y}" text-anchor="end">${esc(n.date)}</text>${msg}</g>`;
     })
     .join("");
 
@@ -59,21 +59,21 @@ export const renderAbout = async (mode, cfg) => {
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${dims.full} ${h}" width="${dims.full}" height="${h}" role="img" aria-label="About ${esc(cfg.user.fullName)} — git log">
 <style>${fcss}
 .card{fill:${pal.card};stroke:${pal.border};stroke-width:2}
-.lb{font:700 ${type.heading}px JM,monospace;fill:${pal.text}}
-.cm{font:400 ${type.floor}px JM,monospace;fill:${pal.muted}}
-.in{font:400 ${type.floor}px JM,monospace;fill:${pal.text}}
-.ha{font:400 ${type.floor}px JM,monospace;fill:${pal.muted}}
-.rf{font:700 ${type.floor}px JM,monospace;fill:${pal.greens[3]}}
-.tx{font:400 ${type.floor}px JM,monospace;fill:${pal.text}}
-.dt{font:400 ${type.floor}px JM,monospace;fill:${pal.muted}}
-.rl{stroke:${pal.greens[2]};stroke-width:3.5;stroke-dasharray:${railLen};stroke-dashoffset:0;animation:rl 12s ${motion.ease} infinite}
+.lb{font:700 ${type.title}px JM,monospace;fill:${pal.text}}
+.cm{font:400 ${type.meta}px JM,monospace;fill:${pal.muted}}
+.in{font:400 ${type.body}px JM,monospace;fill:${pal.text}}
+.ha{font:400 ${type.meta}px JM,monospace;fill:${pal.muted}}
+.rf{font:700 ${type.meta}px JM,monospace;fill:${pal.greens[3]}}
+.tx{font:400 ${type.body}px JM,monospace;fill:${pal.text}}
+.dt{font:400 ${type.meta}px JM,monospace;fill:${pal.muted}}
+.rl{stroke:${pal.greens[2]};stroke-width:3;stroke-dasharray:${railLen};stroke-dashoffset:0;animation:rl 12s ${motion.ease} infinite}
 ${animCss}
 @media(prefers-reduced-motion:reduce){.rl,g{animation:none!important}}
 </style>
 <rect class="card" x="1" y="1" width="${dims.full - 2}" height="${h - 2}" rx="${dims.cardRadius}"/>
-${chrome(pal, "about", "git log --graph", 44, 34, 214)}
+${chrome(pal, "about", "git log --graph", 32, 24, 166)}
 ${introSvg}
-<line class="rl" x1="57" y1="${lineStart}" x2="57" y2="${lineEnd}"/>
+<line class="rl" x1="42" y1="${lineStart}" x2="42" y2="${lineEnd}"/>
 ${logSvg}
 </svg>`
   );

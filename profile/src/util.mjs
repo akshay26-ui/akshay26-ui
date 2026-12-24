@@ -112,8 +112,8 @@ export const loadRawIconSvg = (slug, fill, preferSimple = false) => {
 export const loopOp = (name, start, end, outStart = 88, outEnd = 95, fromS = "opacity:0", toS = "opacity:1") =>
   `@keyframes ${name}{0%{${toS}}${start.toFixed(1)}%{${fromS}}${end.toFixed(1)}%,${outStart.toFixed(1)}%{${toS}}${outEnd.toFixed(1)}%{${fromS}}100%{${toS}}}`;
 
-export const chrome = (pal, label, cmd, x = 44, y = 34, labelEnd = 200) =>
-  `<rect x="${x}" y="${y}" width="18" height="18" rx="${dims.radius}" fill="${pal.greens[3]}"/><text class="lb" x="${x + 30}" y="${y + 18}">${esc(label)}</text><text class="cm" x="${labelEnd}" y="${y + 18}">${esc(cmd)}</text>`;
+export const chrome = (pal, label, cmd, x = 32, y = 26, labelEnd = 180) =>
+  `<rect x="${x}" y="${y}" width="14" height="14" rx="${dims.radius}" fill="${pal.greens[3]}"/><text class="lb" x="${x + 24}" y="${y + 15}">${esc(label)}</text><text class="cm" x="${labelEnd}" y="${y + 15}">${esc(cmd)}</text>`;
 
 export const sampleData = (endDate = "2026-12-24") => {
   const r = rng(1337);
