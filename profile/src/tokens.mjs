@@ -11,14 +11,14 @@ export const dims = {
 };
 
 export const type = {
-  role: 30,
-  title: 28,
-  body: 24,
-  meta: 22,
+  role: 23,
+  title: 22,
+  body: 20,
+  meta: 18,
   caption: 20,
   projectName: 28,
   symbol: 102,
-  loc: 24
+  loc: 20
 };
 
 export const motion = {

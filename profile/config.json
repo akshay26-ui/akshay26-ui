@@ -3,7 +3,7 @@
     "username": "akshay26-ui",
     "headerName": "AKS",
     "fullName": "Akshay Kumar Singh",
-    "role": "Full-Stack Developer & UI/UX Designer",
+    "role": "Full-stack developer & UI/UX designer who ships at hackathons",
     "location": "Delhi, India",
     "education": "Rishihood University (Newton School of Technology)",
     "github": "https://github.com/akshay26-ui",
@@ -49,18 +49,25 @@
     "chromaMin": 16
   },
   "about": {
-    "intro": "I design in Figma, build with React and Next.js, and ship APIs with Node, Express and PostgreSQL.",
     "commits": [
       {
-        "message": "feat: building ORYN, a voice-first desktop AI assistant",
+        "message": "building ORYN, a voice-first desktop AI assistant",
         "date": "now"
       },
       {
-        "message": "learn: going deeper into full-stack architecture",
+        "message": "in my second year of B.Tech in CS & AI",
         "date": "2026"
       },
       {
-        "message": "ship: 3rd place, HPCL Productathon, IIT Roorkee E-Summit",
+        "message": "10+ hackathons, 2 podium finishes, often as team lead",
+        "date": "to date"
+      },
+      {
+        "message": "3rd place at a BITS Pilani hackathon",
+        "date": "Sep 2026"
+      },
+      {
+        "message": "3rd place at HPCL Productathon, IIT Roorkee E-Summit",
         "date": "2026"
       },
       {

@@ -58,26 +58,26 @@ export const renderHeader = async (mode, cfg) => {
       }
     }
   }
-  const rn = rng(42);
   const rects = [];
   for (let c = 0; c < gCols; c++) {
     for (let r = 0; r < gRows; r++) {
       const rx = gx0 + c * pitch;
       const ry = gy0 + r * pitch;
       if (lit.has(`${c},${r}`)) rects.push(`<rect class="l c${c}" x="${rx}" y="${ry}" width="${cell}" height="${cell}" rx="2" fill="${pal.greens[3]}"/>`);
-      else rects.push(`<rect class="n n${Math.floor(rn() * 4)} c${c}" x="${rx}" y="${ry}" width="${cell}" height="${cell}" rx="2" fill="${pal.empty}"/>`);
+      else rects.push(`<rect x="${rx}" y="${ry}" width="${cell}" height="${cell}" rx="2" fill="${pal.empty}"/>`);
     }
   }
+  const hi = mode === "dark" ? "#C8FF80" : "#184200";
   const colCss = [];
   for (let c = 0; c < gCols; c++) {
     const f = c / (gCols - 1);
-    const s = (2 + f * 12).toFixed(1);
-    const e = (Number(s) + 4).toFixed(1);
-    const o = (90 + f * 6).toFixed(1);
-    colCss.push(`@keyframes l${c}{0%{fill:${pal.greens[3]}}2%,${s}%{fill:${pal.greens[0]}}${e}%,${o}%{fill:${pal.greens[3]}}100%{fill:${pal.greens[3]}}}.l.c${c}{animation:l${c} ${motion.headerLoop}s ${motion.ease} infinite}`);
-    colCss.push(`@keyframes d${c}{0%{fill:${pal.empty}}2%,${s}%{fill:${pal.greens[1]}}${e}%,${o}%{fill:${pal.empty}}100%{fill:${pal.empty}}}.n1.c${c}{animation:d${c} ${motion.headerLoop}s ${motion.ease} infinite}`);
-    colCss.push(`@keyframes m${c}{0%{fill:${pal.empty}}2%,${s}%{fill:${pal.greens[0]}}${e}%,${o}%{fill:${pal.empty}}100%{fill:${pal.empty}}}.n2.c${c}{animation:m${c} ${motion.headerLoop}s ${motion.ease} infinite}`);
-    colCss.push(`@keyframes q${c}{0%{fill:${pal.empty}}2%,${s}%{fill:${pal.greens[2]}}${e}%,${o}%{fill:${pal.empty}}100%{fill:${pal.empty}}}.n3.c${c}{animation:q${c} ${motion.headerLoop}s ${motion.ease} infinite}`);
+    const d0 = (f * 0.7).toFixed(2);
+    const p1 = (6 + f * 18).toFixed(1);
+    const p2 = (Number(p1) + 4).toFixed(1);
+    const p3 = (Number(p1) + 9).toFixed(1);
+    colCss.push(`@keyframes b${c}{0%{fill:${pal.greens[2]}}100%{fill:${pal.greens[3]}}}`);
+    colCss.push(`@keyframes s${c}{0%,${p1}%,${p3}%,100%{fill:${pal.greens[3]}}${p2}%{fill:${hi}}}`);
+    colCss.push(`.l.c${c}{animation:b${c} .35s ${motion.ease} ${d0}s forwards,s${c} ${motion.headerLoop}s ease-in-out 1.4s infinite}`);
   }
   const fcss = await fontCss(`${cfg.user.role}${cfg.user.location}`, [400, 700]);
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${dims.full} ${h}" width="${dims.full}" height="${h}" role="img" aria-label="${esc(cfg.user.fullName)} — ${esc(cfg.user.role)}, ${esc(cfg.user.location)}">
@@ -93,8 +93,9 @@ ${colCss.join("")}
 <rect class="card" x="1" y="1" width="${dims.full - 2}" height="${h - 2}" rx="${dims.cardRadius}"/>
 <g transform="translate(32,32)" clip-path="url(#pc)">${frag}</g>
 <g>${rects.join("")}</g>
-<text class="rl" x="${gx0}" y="330">${esc(cfg.user.role)}</text>
-<text class="lc" x="${gx0}" y="368">${esc(cfg.user.location)}</text>
+<text class="rl" x="${gx0}" y="328">${esc(cfg.user.role)}</text>
+<rect x="${gx0}" y="352" width="8" height="8" rx="1.5" fill="${pal.greens[3]}"/>
+<text class="lc" x="${gx0 + 18}" y="363">${esc(cfg.user.location)}</text>
 </svg>`;
   save(`header-${mode}`, svg);
   return { bytes: Buffer.byteLength(svg) };

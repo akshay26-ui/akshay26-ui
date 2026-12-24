@@ -12,11 +12,13 @@ export const avatarPath = path.join(root, "profile/assets/avatar.jpg");
 export const dataPath = path.join(root, "profile/data/github.json");
 
 const f400 = fs.readFileSync(path.join(root, "node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2"));
+const f500 = fs.readFileSync(path.join(root, "node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2"));
 const f700 = fs.readFileSync(path.join(root, "node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2"));
 
 export const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 export const sha = (s) => crypto.createHash("sha1").update(s).digest("hex").slice(0, 7);
 export const fmtNum = (n) => (n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 : 1)}k` : String(n));
+export const textW = (s, size) => String(s).length * size * 0.6;
 
 export const rng = (seed) => {
   let x = seed >>> 0;
@@ -46,7 +48,7 @@ export const fontCss = async (txt, weights) => {
   const uniq = [...new Set(txt)].join("");
   const out = [];
   for (const w of weights) {
-    const src = w === 700 ? f700 : f400;
+    const src = w === 700 ? f700 : w === 500 ? f500 : f400;
     const sub = await subsetFont(src, uniq, { targetFormat: "woff2" });
     out.push(`@font-face{font-family:JM;font-weight:${w};src:url(data:font/woff2;base64,${sub.toString("base64")}) format("woff2")}`);
   }

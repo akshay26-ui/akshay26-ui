@@ -43,8 +43,8 @@ export const renderProject = async (mode, p, i) => {
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${vbW} ${h}" width="${vbW}" height="${h}" role="img" aria-label="${num} ${esc(p.name)} — ${esc(tag)}${mark ? `, ${mark}` : ""} (${esc(tools)})">
 <style>${fcss}
 .card{fill:${pal.card};stroke:${bd};stroke-width:${sw}}
-.no{font:700 ${type.meta}px JM,monospace;fill:${pal.muted}}
-.tg{font:700 ${type.meta}px JM,monospace;fill:${pal.muted}}
+.no{font:700 22px JM,monospace;fill:${pal.muted}}
+.tg{font:700 22px JM,monospace;fill:${pal.muted}}
 .sy{font:700 ${type.symbol}px JM,monospace;fill:${pal.greens[3]}}
 .mk{font:400 ${type.caption}px JM,monospace;fill:${pal.muted}}
 .nm{font:700 ${type.projectName}px JM,monospace;fill:${pal.text}}

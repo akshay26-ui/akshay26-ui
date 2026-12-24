@@ -42,10 +42,11 @@ export const writeReadme = (cfg) => {
     .join("");
 
   const nLangRepos = cfg.projects.filter((p) => p.type !== "contribution").length;
+  const aboutAlt = `About ${cfg.user.fullName} — git log: ${cfg.about.commits.map((c) => `${c.message} (${c.date})`).join("; ")}`;
 
   const md = `<p align="center">${pic("header", `${cfg.user.fullName} — ${cfg.user.role}`, "100%")}</p>
 
-<p align="center">${picMob("about", `About ${cfg.user.fullName}`, "100%")}</p>
+<p align="center">${picMob("about", aboutAlt, "100%")}</p>
 
 <p align="center">${picMob("stack", `Tech stack — ${cfg.stack.reduce((s, g) => s + g.tools.length, 0)} tools`, "100%")}</p>
 
