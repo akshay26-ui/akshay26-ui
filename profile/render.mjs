@@ -1,0 +1,53 @@
+import fs from "node:fs";
+import path from "node:path";
+import { loadData, outDir, root } from "./src/util.mjs";
+import { renderHeader } from "./src/header.mjs";
+import { renderAbout } from "./src/about.mjs";
+import { renderStack } from "./src/stack.mjs";
+import { renderProject, renderProjectHeading } from "./src/projects.mjs";
+import { renderStats } from "./src/stats.mjs";
+import { renderLanguages } from "./src/languages.mjs";
+import { renderStreak } from "./src/streak.mjs";
+import { renderLink } from "./src/links.mjs";
+import { renderFooter } from "./src/footer.mjs";
+import { writeReadme } from "./src/readme.mjs";
+import { writePreview } from "./src/preview.mjs";
+
+const cfg = JSON.parse(fs.readFileSync(path.join(root, "profile/config.json"), "utf8"));
+const args = process.argv.slice(2);
+const strict = args.includes("--strict");
+const headerOnly = args.includes("--header-only");
+const stillsArg = args.find((a) => a.startsWith("--stills="));
+const stillsDir = stillsArg ? stillsArg.slice(9) : null;
+
+const main = async () => {
+  const data = loadData(cfg, strict);
+  if (!headerOnly) {
+    fs.rmSync(outDir, { recursive: true, force: true });
+    fs.mkdirSync(outDir, { recursive: true });
+  }
+  for (const mode of ["dark", "light"]) {
+    const info = await renderHeader(mode, cfg, { stillsDir });
+    if (headerOnly) {
+      console.log(`header-${mode}.svg: ${info.bytes} B`);
+      continue;
+    }
+    await renderAbout(mode, cfg);
+    await renderStack(mode, cfg);
+    await renderProjectHeading(mode, cfg);
+    for (let i = 0; i < cfg.projects.length; i++) await renderProject(mode, cfg.projects[i], i);
+    await renderStats(mode, data);
+    await renderLanguages(mode, data);
+    await renderStreak(mode, data);
+    for (let i = 0; i < cfg.links.length; i++) await renderLink(mode, cfg.links[i], i);
+    await renderFooter(mode);
+  }
+  if (!headerOnly) {
+    writeReadme(cfg);
+    writePreview(cfg);
+    const files = fs.readdirSync(outDir).filter((f) => f.endsWith(".svg"));
+    console.log(`Rendered ${files.length} SVGs (${data.sample ? "Sample data" : "real data"}) and wrote README.md`);
+  }
+};
+
+await main();

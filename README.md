@@ -1,306 +1,35 @@
-<!-- ═══════════════════════════════════════════════════════════
-     HERO BANNER
-═══════════════════════════════════════════════════════════════ -->
-<div align="center">
-  <img src="Github_banner_.png" alt="Akshay Kumar Singh — Frontend Developer & UI/UX Designer" width="100%"/>
-</div>
-<br>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/header-light.svg"><img alt="Akshay Kumar Singh — Full-Stack Developer &amp; UI/UX Designer" src="./profile/cards/header-dark.svg" width="100%"></picture></p>
 
-<!-- ═══════════════════════════════════════════════════════════
-     ROTATING ROLES
-═══════════════════════════════════════════════════════════════ -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=600&color=AAAAAA&center=true&vCenter=true&width=660&height=44&lines=Building+Modern+User+Experiences;Crafting+Scalable+Web+Applications;Designing+AI-Powered+Productivity+Tools;Frontend+Developer+%E2%80%A2+UI%2FUX+Designer;Open+Source+Contributor" alt="Rotating roles"/>
-</div>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg"><img alt="About Akshay Kumar Singh" src="./profile/cards/about-dark.svg" width="100%"></picture></p>
 
-<br/>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stack-light.svg"><img alt="Tech stack — 22 tools" src="./profile/cards/stack-dark.svg" width="100%"></picture></p>
 
-<!-- ═══════════════════════════════════════════════════════════
-     DIL SE ❤️ DEVELOPER
-═══════════════════════════════════════════════════════════════ -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=62&pause=99999&color=7FFF00&center=true&vCenter=true&repeat=false&width=900&height=110&lines=Dil+Se+%E2%9D%A4%EF%B8%8F+Developer" alt="❤️ Dil Se Developer"/>
-</div>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-heading-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-heading-light.svg"><img alt="Projects — 6 builds" src="./profile/cards/project-heading-dark.svg" width="100%"></picture></p>
 
-<!-- ═══════════════════════════════════════════════════════════
-     TAGLINE + CONNECT
-     LinkedIn: raw SVG from skill-icons (real blue square with "in")
-═══════════════════════════════════════════════════════════════ -->
-<div align="center">
-  <p>Crafting modern user experiences, scalable web applications, and AI-powered productivity solutions.</p>
-  <br/>
-  <a href="https://www.linkedin.com/in/akshay-kumar-singh-327280374/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="https://instagram.com/mr._akshay_aks">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="28" alt="Instagram"/>
-  </a>
-  &nbsp;
-  <a href="mailto:akshayandakshay13@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Gmail"/>
-  </a>
-</div>
+<p align="center"><a href="https://intimidator-8u3j.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-hp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-hp-light.svg"><img alt="01 HPCL Intel — Sales AI" src="./profile/cards/project-hp-dark.svg" width="33.33%" align="top"></picture></a><a href="https://chai-adda-solution.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-ca-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-ca-light.svg"><img alt="02 Chai Adda — Food" src="./profile/cards/project-ca-dark.svg" width="33.33%" align="top"></picture></a><a href="https://rishi-sphere.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-rs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-rs-light.svg"><img alt="03 RishiSphere — Events" src="./profile/cards/project-rs-dark.svg" width="33.33%" align="top"></picture></a></p>
 
-<br/>
+<p align="center"><a href="https://indiarun.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-ir-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-ir-light.svg"><img alt="04 IndiaRun — AI" src="./profile/cards/project-ir-dark.svg" width="33.33%" align="top"></picture></a><a href="https://nst-sharktank.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-ur-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-ur-light.svg"><img alt="05 Udyog Radar — B2B" src="./profile/cards/project-ur-dark.svg" width="33.33%" align="top"></picture></a><a href="https://collabryd.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-cb-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-cb-light.svg"><img alt="06 Collabyrd — Teams" src="./profile/cards/project-cb-dark.svg" width="33.33%" align="top"></picture></a></p>
 
----
+<details>
+<summary>All links</summary>
 
-<!-- ═══════════════════════════════════════════════════════════
-     1. ABOUT — centered
-═══════════════════════════════════════════════════════════════ -->
+- **HPCL Intel** (3rd place) — 3rd place, HPCL Productathon (IIT Roorkee E-Summit). AI-powered sales intelligence and lead prioritization platform using web scraping, tenders, and public market signals. [Live](https://intimidator-8u3j.vercel.app) · [Repo](https://github.com/akshay26-ui/Intimidators)
+- **Chai Adda** — Token-based campus food-hub ordering web app with React, Vite, Tailwind, GSAP, QR payment, and live order-status tracking. [Live](https://chai-adda-solution.vercel.app) · [Repo](https://github.com/akshay26-ui/Chai-Adda-Solution)
+- **RishiSphere** — Unified campus event calendar with conflict flagging, student enrollment, attendance tracking, and Express + PostgreSQL + Drizzle backend. [Live](https://rishi-sphere.vercel.app) · [Repo](https://github.com/akshay26-ui/RishiSphere)
+- **IndiaRun** — 6-stage AI product accelerator (Aura Agent) with Next.js, FastAPI, and PostgreSQL guiding founders from idea intake to competitor whitespace analysis. [Live](https://indiarun.vercel.app) · [Repo](https://github.com/akshay26-ui/indiarun)
+- **Udyog Radar** — Next.js industrial intelligence platform that detects expansion signals and turns them into territory-ready sales opportunities. [Live](https://nst-sharktank.vercel.app) · [Repo](https://github.com/akshay26-ui/Udyog-Radar-SharkTank-NST)
+- **Collabyrd** — Campus-first student collaboration and project recruitment Turborepo monorepo with React 19, Express 5, PostgreSQL 18, Drizzle ORM, Argon2id, and Socket.IO. [Live](https://collabryd.vercel.app) · [Repo](https://github.com/akshay26-ui/Collabryd)
+- **AsyncNode** (contribution) — Self-hostable visual workflow automation platform with React Flow, Express 5, Drizzle + PostgreSQL, BullMQ + Redis, and live Socket.IO execution logs. [Repo](https://github.com/akshay26-ui/asyncnode)
+- **CampusPulse** — Full-stack campus group food-ordering monorepo with Next.js 16, Express 5, PostgreSQL, Drizzle ORM, Socket.IO, and shared Zod contracts. [Repo](https://github.com/akshay26-ui/swiggy_foodforthought)
+- **Museum Art Explorer** — Search, filter, and bookmark artworks across 470,000+ pieces via the Metropolitan Museum of Art public API. [Live](https://museum-art-explorer-gamma.vercel.app) · [Repo](https://github.com/akshay26-ui/museum-art-explorer)
+- **Tradiant** — Multi-page HTML/CSS personal finance capstone (live Vercel deployment currently returns 404). [Repo](https://github.com/akshay26-ui/Tradiant)
 
-<div align="center">
+</details>
 
-### <img src="https://img.shields.io/badge/▍-7fff00?style=flat-square" alt=""/> &nbsp;About
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img alt="GitHub stats" src="./profile/cards/stats-dark.svg" width="50%" align="top"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg"><img alt="Top languages excluding forks" src="./profile/cards/languages-dark.svg" width="50%" align="top"></picture></p>
 
-I build purposeful digital products at the intersection of design and engineering.
-My work spans React ecosystems, Next.js, modern UI systems, and AI-assisted productivity workflows with n8n.
-Currently expanding into full-stack architecture.
-Open to collaborations, open source, and projects that push the boundary of web experience.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img alt="Contribution streak" src="./profile/cards/streak-dark.svg" width="100%"></picture></p>
 
-</div>
+<p align="center"><a href="https://www.linkedin.com/in/akshay-kumar-singh-327280374/"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/links-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/links-linkedin-light.svg"><img alt="LinkedIn" src="./profile/cards/links-linkedin-dark.svg" width="25%" align="top"></picture></a><a href="https://github.com/akshay26-ui"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/links-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/links-github-light.svg"><img alt="GitHub" src="./profile/cards/links-github-dark.svg" width="25%" align="top"></picture></a><a href="https://instagram.com/mr._akshay_aks"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/links-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/links-instagram-light.svg"><img alt="Instagram" src="./profile/cards/links-instagram-dark.svg" width="25%" align="top"></picture></a><a href="mailto:akshayandakshay13@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/links-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/links-email-light.svg"><img alt="Email" src="./profile/cards/links-email-dark.svg" width="25%" align="top"></picture></a></p>
 
----
-
-<!-- ═══════════════════════════════════════════════════════════
-     2. PROFILE STATS SVGs — side by side, full width
-═══════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/akshay26-ui/akshay26-ui/stats-output/stats.svg" alt="GitHub Stats Graph"/>
-  &nbsp;
-  <img width="49%" src="https://raw.githubusercontent.com/akshay26-ui/akshay26-ui/languages-output/languages.svg" alt="Top Languages Graph"/>
-</div>
-
-<br/>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════
-     3. CURRENT FOCUS — HTML table, smaller font, no header row
-═══════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-### <img src="https://img.shields.io/badge/▍-7fff00?style=flat-square" alt=""/> &nbsp;Current Focus
-
-<br/>
-
-<table>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/Building-Full--Stack_Apps-7fff00?style=for-the-badge&labelColor=000000" alt="Building"/></td>
-    <td><span style="font-size:12.5px"><strong>React · Node.js · MongoDB</strong></span></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/Learning-Node.js_%26_Backend-7fff00?style=for-the-badge&labelColor=000000" alt="Learning"/></td>
-    <td><span style="font-size:12.5px"><strong>Server-Side Engineering</strong></span></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/Building-AI_Productivity_Tools-7fff00?style=for-the-badge&labelColor=000000" alt="AI"/></td>
-    <td><span style="font-size:12.5px"><strong>n8n Automation Workflows</strong></span></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/Designing-Modern_UI_Systems-7fff00?style=for-the-badge&labelColor=000000" alt="Designing"/></td>
-    <td><span style="font-size:12.5px"><strong>React & Next.js</strong></span></td>
-  </tr>
-       <tr>
-    <td align="center"><img src="https://img.shields.io/badge/PRODUCTATHON--IITR_2025-3rd_Place_Winner-7fff00?style=for-the-badge&labelColor=000000" alt="Award"/></td>
-    <td><span style="font-size:12.5px"><strong>IIT Roorkee Hackathon · 2025</strong></span></td>
-  </tr>
-</table>
-
-</div>
-
-<br/>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════
-     4. STACK
-═══════════════════════════════════════════════════════════════ -->
-
-## Stack
-
-<!-- ── FRONTEND ─────────────────────────────────────────── -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Frontend-7fff00?style=for-the-badge&labelColor=000000" alt="Frontend"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="56" title="React" alt="React"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=nextjs" height="56" title="Next.js" alt="Next.js"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="56" title="JavaScript" alt="JavaScript"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="56" title="TypeScript" alt="TypeScript"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="56" title="HTML5" alt="HTML5"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="56" title="CSS3" alt="CSS3"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="56" title="Tailwind CSS" alt="Tailwind CSS"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" height="56" title="Vite" alt="Vite"/>
-</div>
-
-<br/><br/>
-
-<!-- ── LANGUAGE ────────────────────────────────────────── -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Language-7fff00?style=for-the-badge&labelColor=000000" alt="Language"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="56" title="Python" alt="Python"/>
-</div>
-
-<br/><br/>
-
-<!-- ── DESIGN — single row, no Lightroom ─────────────────── -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Design-7fff00?style=for-the-badge&labelColor=000000" alt="Design"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=figma" height="56" title="Figma" alt="Figma"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=ps" height="56" title="Adobe Photoshop" alt="Adobe Photoshop"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=ai" height="56" title="Adobe Illustrator" alt="Adobe Illustrator"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=pr" height="56" title="Adobe Premiere Pro" alt="Adobe Premiere Pro"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=ae" height="56" title="Adobe After Effects" alt="Adobe After Effects"/>
-</div>
-
-<br/><br/>
-
-<!-- ── TOOLS ───────────────────────────────────────────── -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Tools-7fff00?style=for-the-badge&labelColor=000000" alt="Tools"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="56" title="Git" alt="Git"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=github" height="56" title="GitHub" alt="GitHub"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=vercel" height="56" title="Vercel" alt="Vercel"/>
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=netlify" height="56" title="Netlify" alt="Netlify"/>
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════
-     5. GITHUB — streak + activity graph + snake
-═══════════════════════════════════════════════════════════════ -->
-
-## GitHub
-
-<div align="center">
-  <img width="98%" src="https://streak-stats.demolab.com/?user=akshay26-ui&hide_border=true&background=000000&ring=7FFF00&fire=7FFF00&currStreakLabel=7FFF00&sideLabels=F5F5F5&currStreakNum=F5F5F5&sideNums=F5F5F5" alt="GitHub Streak"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=akshay26-ui&bg_color=000000&color=7fff00&line=7fff00&point=ffffff&area=true&area_color=003300&hide_border=true" alt="GitHub Activity Graph"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/akshay26-ui/akshay26-ui/snake-output/snake.svg" alt="GitHub Contribution Snake" width="100%"/>
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════
-     6. PROJECTS
-═══════════════════════════════════════════════════════════════ -->
-
-## Projects
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h2>HPCL Intel</h2>
-      <h4>AI-Powered Sales Intelligence Platform</h4>
-      <p>
-        <img src="https://img.shields.io/badge/PRODUCTATHON--IITR_2025-3rd_Place_Winner-7fff00?style=flat-square&labelColor=000000" alt="Award"/>
-      </p>
-      <p>AI-powered sales intelligence platform leveraging web scraping, analytics, and automation to deliver actionable business insights.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-        <img src="https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js"/>
-        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=ffffff" alt="Express.js"/>
-        <img src="https://img.shields.io/badge/MongoDB-000000?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB"/>
-        <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/>
-      </p>
-      <p>
-        <a href="https://github.com/akshay26-ui/Intimidators">
-          <img src="https://img.shields.io/badge/Repository-111111?style=flat-square&logo=github&logoColor=7fff00" alt="Repository"/>
-        </a>
-        &nbsp;
-        <a href="https://intimidator-8u3j.vercel.app/">
-          <img src="https://img.shields.io/badge/Live_Demo-111111?style=flat-square&logo=vercel&logoColor=7fff00" alt="Live Demo"/>
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h2>RishiSphere</h2>
-      <h4>Unified Campus Event Ecosystem</h4>
-      <p>
-        <img src="https://img.shields.io/badge/Campus_Platform-Full_Stack-7fff00?style=flat-square&labelColor=000000" alt="Campus Platform"/>
-      </p>
-      <p>One calendar for every campus event. Eliminates scheduling conflicts, centralizes participation, and gives administrators complete visibility into campus activity.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-        <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript"/>
-        <img src="https://img.shields.io/badge/Tailwind-000000?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/>
-        <img src="https://img.shields.io/badge/Drizzle-000000?style=flat-square&logo=drizzle&logoColor=C5F74F" alt="Drizzle"/>
-      </p>
-      <p>
-        <a href="https://github.com/akshay26-ui/RishiSphere">
-          <img src="https://img.shields.io/badge/Repository-111111?style=flat-square&logo=github&logoColor=7fff00" alt="Repository"/>
-        </a>
-        &nbsp;
-        <a href="https://rishi-sphere.vercel.app/">
-          <img src="https://img.shields.io/badge/Live_Demo-111111?style=flat-square&logo=vercel&logoColor=7fff00" alt="Live Demo"/>
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════
-     CONNECT
-═══════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/akshay-kumar-singh-327280374/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="https://instagram.com/mr._akshay_aks">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  &nbsp;
-  <a href="mailto:akshayandakshay13@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-</div>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/footer-light.svg"><img alt="Dil Se Developer" src="./profile/cards/footer-dark.svg" width="100%"></picture></p>

@@ -1,0 +1,63 @@
+import fs from "node:fs";
+import path from "node:path";
+import { esc, root } from "./util.mjs";
+
+const pic = (name, alt, width, extra = "") =>
+  `<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/${name}-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/${name}-light.svg"><img alt="${esc(alt)}" src="./profile/cards/${name}-dark.svg" width="${width}"${extra}></picture>`;
+
+export const writeReadme = (cfg) => {
+  const projRows = [];
+  for (let i = 0; i < cfg.projects.length; i += 3) {
+    const slice = cfg.projects.slice(i, i + 3);
+    projRows.push(
+      `<p align="center">${slice
+        .map((p, k) => {
+          const href = p.live || `https://github.com/${cfg.user.username}/${p.repo}`;
+          const num = String(i + k + 1).padStart(2, "0");
+          return `<a href="${href}">${pic(`project-${p.symbol.toLowerCase()}`, `${num} ${p.name} — ${p.tag}`, "33.33%", ' align="top"')}</a>`;
+        })
+        .join("")}</p>`
+    );
+  }
+
+  const allItems = [...cfg.projects, ...(cfg.extraProjects || [])];
+  const detailsList = allItems
+    .map((p) => {
+      const repoUrl = `https://github.com/${cfg.user.username}/${p.repo}`;
+      const lnk = p.live ? `[Live](${p.live}) · [Repo](${repoUrl})` : `[Repo](${repoUrl})`;
+      const note = p.label ? ` (${p.label})` : p.award ? " (3rd place)" : "";
+      return `- **${p.name}**${note} — ${p.description} ${lnk}`;
+    })
+    .join("\n");
+
+  const links = cfg.links
+    .map((l) => `<a href="${l.url}">${pic(`links-${l.slug}`, l.label, "25%", ' align="top"')}</a>`)
+    .join("");
+
+  const md = `<p align="center">${pic("header", `${cfg.user.fullName} — ${cfg.user.role}`, "100%")}</p>
+
+<p align="center">${pic("about", `About ${cfg.user.fullName}`, "100%")}</p>
+
+<p align="center">${pic("stack", `Tech stack — ${cfg.stack.reduce((s, g) => s + g.tools.length, 0)} tools`, "100%")}</p>
+
+<p align="center">${pic("project-heading", `Projects — ${cfg.projects.length} builds`, "100%")}</p>
+
+${projRows.join("\n\n")}
+
+<details>
+<summary>All links</summary>
+
+${detailsList}
+
+</details>
+
+<p align="center">${pic("stats", "GitHub stats", "50%", ' align="top"')}${pic("languages", "Top languages excluding forks", "50%", ' align="top"')}</p>
+
+<p align="center">${pic("streak", "Contribution streak", "100%")}</p>
+
+<p align="center">${links}</p>
+
+<p align="center">${pic("footer", "Dil Se Developer", "100%")}</p>
+`;
+  fs.writeFileSync(path.join(root, "README.md"), md);
+};
