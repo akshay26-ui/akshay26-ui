@@ -1,20 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 224" width="320" height="224" role="img" aria-label="04 Udyog Radar">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 234" width="320" height="234" role="img" aria-label="04 Udyog Radar">
 <style>@font-face{font-family:JM;font-weight:500;src:url(data:font/woff2;base64,d09GMgABAAAAAATIABAAAAAACSQAAARuAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAgQQRCAqGeIVhCxoAATYCJAMaBCAFhCgHIAwHG10HUVRRUsm+SLCpqF0OvggawyU1ssWDzONnNAYfpOD78fw/977tc19J6WV55VBioVCAYwGPBSg+XIvo2NAsH////3fafZOkmFfIIYskhTSRpmv5/FdI2/3ePf8yz9vu/RvJiAeRJiEERlWf3/0PsA774JjpooUieWCzGY9u61sWpWXQKApooPNxlW44Wn8kSIE+Pj3Yr7pl6UwQlZfj4p0IxgGlRCM6wyIYtS4Bul7VzeCnhcH/AMGoQ1mIkc+GHWqxB4JgzrC27vMFi3rOo8AtnZ8HohSBYoQnG0tvBsBPaCvqz5tCHzycFECvvaAOiXlsY4kYVphHYB/xtG2LEfDv5Z5RsJjH1IjKNACCgnT5D/KbugcoNJjHEFaJPQLLfieGYdsEJBq1oJhY0RZa8QW9P5ebM+OeOy4676xjjthXgERk8L9grHH7LwMzINsAeQSgBZQoQszqRpja6B+WiKODkoPCgqLYgQICMAvvmp6G9VPlHWQnSTDwLi/aMEGS1M4ZxMLM9eN412Rmn2pphTd4MR7K2DkUQ3q9q9KAIBHJ1thqEXUFYP04ONEGCObhVqS0o4RJJbKPgbO1IBN+h1AbbiUnA1a0WjqtcjcVURIgvWD91EZ5mIUBN692A9m3iWhp68UdJy7EnroU34VthsYgE2wvYmyYwalq+nTbzrdowzu48RtY/zoQBSArNgFGmGie/1Bilij6tBWVjq+Hlas2s62cXStkhUUyxX/ZCmD72xcsNAa5guS0Qr5OnumN9WXwxb/V0F5Ta2vvPiHmLgiu+7TO4VextK3LsMDQstxuDgvXdJWyG1WVKl75sbzAnLz9wPRvMtJ9p/qNdFNxXaXWFkusO+Oad9qjbVp5u6Qe8V3FfsVdsfS1ar/qNZx61HMjb1u2HJmjmwpry/QtFN030EfRLfra8sLmKLA5BXXGzo540RKSechulVm5B9h+xUab1qfdq5P2ZlisQPp0e7UtyF6avlf+WrlX9UouG1TtVQ6BJctmj0sp6qjprGm3uPoy6QT1Xan0nqoLbj2qnRxiLVsoNXq1Qq/RKV2E54DtX2KSyvu1BTpZn1laUgoAPl2BFgDKirsVOr28QB5ZFKhC7uF9QnpiQlqCvofEdNh/yy7GW85+kf2W8zKAoM6Y8avKtvUFa776MZp/8Gfi6km5/fzYp5/q/5nVXh/RKxC+AuiDEca/mB4QD9P+mzo1a6BRq14tC55KFUAw7sWwt/pVuzUKY5410o7gq7+lIE49F5RJbwSNKwPN7bigs6qV3zvGKwjjdhGxoy4Sp6ijOJ3/p9yhuVE8KixGcbEzqmFmYreEWxszOyubxSqZLaazEMXOY5EaNA8adz6xFReOkO0fTSHCIyIkzAdHrZKOej9iI1pRPxfKwhXWFCadUq1HG7DCwhfEUogIQsixuUU017DXpHoL0RzMjGsnaS2xmA1t4Sxjzp6bFhuwiAofn5V99PuWMOAxornxT+iW//ZILgZPvoGZCIjsj/m/Zcw9) format("woff2")}@font-face{font-family:JM;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAS4ABAAAAAACSAAAARdAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAgQQRCAqGdIVdCxoAATYCJAMaBCAFhCYHIAwHG1cHUVRxXiD7uoA7LBp+i9IjxYRoYqwzOqo94S9CF+xsupv2T8mjoh/8/7eW3ferZ06nKoCkoxbBAYJbO7GdBWCHpFcjSmKXZOffzvoLK8LkzwoTwLszm/yIkxyMFqrBEtDrr7uiOqLJ3S9MLeMwcK//y/wLQ6zzLeseDQtOKo36H2AddiYg5Ffk7PwfM1208D4uhWY8imhLm0XF872Jz6MDdLvQewM9oCPi06Guk8BM5O2TICAbADAM4RApYoQAT7V+JWPG6WygmgjgvwAEeFoxlM78tHUX0ynQCLCmVmSz7B4psKS0AZhMnbUALCMABlkEtKLnpAGAE9TbVP2DT+D8a1J3PSXH/3OwVnsF1KtAiBgDipUCzUo3r4zQJcDqoxIleYhi5TiEKR8ACDAApe0e2CyAfQfAAAcUK0NAsXI2AZRrVkZMPRHIwo4SFJaWs+nF6O/lXnrmovNOOeGY/fbangiohP4rD1w255cDFACqB2gdAIAIADCEAar+DkFeVmFNKMutyy3MLeVHZGeHVOjLp2RiwuzaOd5c6HP1Xu8XJ0+pEGWswyqUMb1n6q0QEr/tk1nunz/ftQjm5bsyMaOvJJ8ImbWGAfaER2fPUIhmVa5TfZIDGZsusqg0czTfL2bozF7+HE+weJINFhgQ4CU6yCWkAmHEbi1+bJhNn7laN/tgVhyuqrlhlYtySEM4iBlmJmOTQLXbdDKSo2ytDMuoU7AA3e+/6hg+RxIqVfL7ScnR7SPu0ZOdb/RQAh/hMcAV30ij2u01cAYTq2HN9lq0gQb/2Cm3zhx3Bg4JWfN8ttWwuVq/ybuG6KCjsIlsn11wK0f8OIFzpQcYf8aZOvCfJZglz1GBrFVm1EmfDJTtvrzt9+Zo/xMpPa4rLlJJDktUIpETHoZOcGHkCucig10S6rstNWiktvUsFSfXszaqe7uvNLKNYU2SZNvSFhjZcwqScApwU4TgNEkcJBJGYVQokYZdOQRBigTWm+EgjjBxAT8Ii2CVUYwOGd3hjgY3SlKsPUN4VCRW4y5wre7T26pDqLvYtAxl3Lu41r23+hcuZRifpohZAoyiTKkKNUIVcfgHm8X+QMdZ8mpAPjgoiV4NB/vJ73afOcq7w3h3bdtVcgAQYD3R8PtvTq/lDfkXO/cR4PWjc5cBXr968Pshhmyu+4xIYwAI5IDCZs1gXlCBEoK/SzYLDx2VaQoqCqsYZFYABGSzk5hrpHet5zAgkOBQlAXc40MNRLWnwIi5Bxw99oOIViRIUUmBT9NslECQTSlIE3MP5JGNf858aoEp0pIoKWo0SkJUgBMSFRZB00BohBxKVEqeXlpKGh8hLSHIAcnJi46+axhGACMm3ikfZtRw7Nrqz9EgzN3I1VI/P1oqLWOT3F9YLxOLYuMwWw+C0nmh0STH9hgksNd5RQEtInNZq8SsM4fRMvJmCQmFRWffV7BOICAtSXhDqcI/WtnKCOj7HwxAON5q/7doKwA=) format("woff2")}
 .card{fill:#F2F8F0;stroke:#C4DCC0;stroke-width:1.75;stroke-opacity:1}
 .bm{fill:none;stroke:#7A5200;stroke-width:3;stroke-linecap:round;stroke-dasharray:16 84;animation:bm 5.5s linear infinite}
 .no{font:700 28px JM,monospace;fill:#4B614D}
 .sy{font:500 66px JM,monospace;fill:#2E7D00}
 .nm{font:700 30px JM,monospace;fill:#132215}
-.wr{animation:pt .48s cubic-bezier(0.23,1,0.32,1) both;animation-delay:0.17s;transform-origin:167.5px 112px}
+.aw{font:700 22px JM,monospace;fill:#7A5200}
+.wr{animation:pt .48s cubic-bezier(0.23,1,0.32,1) both;animation-delay:0.17s;transform-origin:167.5px 117px}
 @keyframes pt{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
 @keyframes bm{from{stroke-dashoffset:0}to{stroke-dashoffset:-100}}
 @media(prefers-reduced-motion:reduce){.wr,.bm{animation:none!important}.bm{stroke-dashoffset:12}}
 </style>
 <g class="wr">
-<rect class="card" x="16.5" y="1.5" width="302" height="221" rx="12"/>
+<rect class="card" x="16.5" y="1.5" width="302" height="231" rx="12"/>
 
 <text class="no" x="33" y="44">04</text>
-<text class="sy" x="167.5" y="128" text-anchor="middle">Ur</text>
-<text class="nm" x="167.5" y="186" text-anchor="middle">Udyog Radar</text>
+<text class="sy" x="167.5" y="118" text-anchor="middle">Ur</text>
+<text class="nm" x="167.5" y="168" text-anchor="middle">Udyog Radar</text>
+
 </g>
 </svg>

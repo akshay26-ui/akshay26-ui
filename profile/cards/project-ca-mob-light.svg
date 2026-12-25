@@ -1,20 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 224" width="320" height="224" role="img" aria-label="08 Chai Adda">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 234" width="320" height="234" role="img" aria-label="08 Chai Adda">
 <style>@font-face{font-family:JM;font-weight:500;src:url(data:font/woff2;base64,d09GMgABAAAAAATsABAAAAAACVwAAASRAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAbBEICoZ0hWsLHAABNgIkAzQEIAWEKAcgDAcboQejooxM2sj++kA7wjKuZzYaZwoEGpQkhqHxpyV6l5zwW4Uwq9NaeuNX05binwJBL8b34P/5/f3/mGufq70fiCrm95K+lNo+9cNVzmJIELKa/v88+zsfYkYqkt8krfMKOThNqqEWu0/suJLMw9vt/bvaopbQUdy8BRhEUXiexlFgkcdS/vuX9VKhZr7+B1iHrXMruaDorAaB889KIPz/71V9NxsswTExgInFODT2wjE3UDAaz4kmXYP6qadUsAItsE9WLQh0dBuifrPGCIk3I1AEAETyRARAWJlekx0YFpsnAkskgP8CAJwhyLznsVocrsMqoDXkxiz7WgYJ6lX7uCosYW5JRshzsoweT9Lahl9kYLetBWDBul474DEHYCiopOXW+RmAO7SR8p9/P5BhUk8bDe87gRV7CdosNDRtoMpGXW1nSRxuAP7LJBpK0S1zAUe+KHMeMoBa/QJ9UEt9c5EDVeYTiITWAirgbT7TRoHGMCviSb/IkIhn96XFHXfUoaRKICJ871IAxQAaAKVQDzoAqANUAQCMGENXth/OMaCu0NYcaktqfUVJUWNTkXbYEjb51X5lQ1h9nDUH0bZtO5/KpXoWdvQTfJp++8NihB2lEPF41XYqVQi6Dd06D3Ua8/KDEat3SCoSxNiWuJQ+1AyE1QoJEJWaIlCdCURCX0pucYL0ARa5HcUWUCRkEfT9LmUoAiz2mu0TeWqIhlaVas2a66dIxD2+CketkrxwTax+VLORe0dXVq6A2GgV/Hj33b97G0at+87n/5Bx7Xnlt9dlIZlsdegXyFl4nCwwFkTmedxi4Qgyh6rq+xT1nrbSHyjqAV1lyDxHwC+r2YTXJyYyJ4jeAaL3lr+8xDkaT7MDbHRcEtat16Vt3SGNSyNzHOta2dG1HxYIc335UwWuL2zxuxhx67y5M9V/FWmzyPhdu7LEJXo/fYlQPdDs1zyAyL/qDRC3HUdepzVUFJP1KkuewolLmjQE2afsRXbti6ssdLPyKqrAGBCZF1RWG68i88jAUAVeZcnQyEwZKGSmpybq/47mnTuadtj+nc1A9mewCXIqoUX2rKtJVAw+aus9hONne1sfBUW5r8WWY1KTkpilGY2ivRuxFdzZZE8aqT3hvAyhvIwIUyZb3NVSxYNdTJuS0cLg5sO7P8AOdjYfbNt9ECssBllFw1pwAYtG+uhKXiNgU3L34Vu+dOp3fr77Dnj18HTWy1/e/7FWt62d/xVkGQDh9dttA9Cu2wINKkPx2ZAqoRsCoAMfRMSD4AIHngB4h0CxffIuyLLD5hgItnPUFIAbPq48GXCHZ0qc5zkT+hcTMC+jQYyb1UdWJSjSYUOGXAOlZP/blrEMLOlTU1TnNKyoSsLxEvAkI2riBJIS0TAXwTBkUJGkbohXn7o+vegQkzswpAR8FoOTwSkp58PRckG07CBkKNn7qooGCWxYKIn1m/XpN2HQgDQGp2gDmMgJhClYXRQwqE+ZgCNtZ4wYJuozMITpYPnQsH5DNOTkSiTgz41gyXD61MgFbCo3PdVpvkq2/8EBUnol/rtkFwAA) format("woff2")}@font-face{font-family:JM;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAATMABAAAAAACVgAAARwAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAbBEICoZwhWMLHAABNgIkAzQEIAWEJgcgDAcblwfILgbc3Q2RMAIBkaga1s3ZNnvDuRoPxdrr273LDyGMz1SBIhYmqmjv7I+qUK0RgEqVZVVddQ7ysknr3TMqZ1khWQBVauh1AH8VHr+D3m0PIm8nfglVygwyxmNG0f8A67Aj//p7Td+mg2U8eUkHD8Y4VFqj0qsFKBjwhsHSrgJFzz7YBSxHKmfYNsT9XqExQuLbAl2AENqEELpF//0OU25ALnFEKrBSwsX/sMM6gjG5bXNG5GXAKcQNhdAGSF/LKNAcZ5mxaWBF3VLW0MZqSLGvzDsmL2ghm3YUwBX1BsQjoEUoQNIukQ4HL58CeMOc5OLweJPgW8jWHCCv/w7IldzHHPOHZhNDKlrqepmYlIcA/2XuIqeFIWYKIaNPfUxCNPIr8g5A/gOJAkNMBRDPHWDAq5lKcyh8hcER4iRfyBwl/QV3qSiYMWW8kARCgI/uBd1gAugleogHAMaAIQBSSHlemRO1kIi29rlp8uWeyx3nek5MTp0gPyZHkDQklZGsmdm+NrR5g2jZ3kaK+uyQz/cWdNRKanbIapDPJ9JZrU11yzZSH3Jn1I3ULFdIhz4C2REdm9WmpnUHiY6mg6oarqg3GjY6NQi53EUbaoKgvqXTjU7fGrcUnPSdR1Gxojs7SRLKal2mFCj92pZXqj5EUQ+VOyc34lrt8/fUw1Viqq+oOUbr7K/ZVNORGztVqgdvoBqp1/fYP96bfrJX5XznXfbPEHypz/391GmJre0pyWvYbeckMXyjsWDcNyqJweEmMPyi8ApGPJ2eTw+hF9DpCfSKMD8igQG/5CahF8lTtbHNqEugp6tSUmIlLjZGxefFafKLoy/4B+m5thFMjOmONzodODiL4FCuxWVH9xOx2UqWVIS/uGlaY8v3S5JvvMClosupFB69hc6jULSMFoYWxN/KH5gk2d1gSYRseXSqMbk8nMZEvbgMHYievMEXs28/WMkB93ZuItOXwPwxXyKRyeUlDHo5qYwDmj/tgFFV07/eZN+6RdcMTISIvGSKnz4Q40fwbDJplGYHV5mXF+FqP4xm0CR27MjQ8IqUtBTGJ0/7idACb/w2Rxfsy1THoWx2DOqt9g1ha/HbhT4h4/aen2Gzdnpka/vIKf4VyBWWaOga6EsquCpk7hTnfg5BnpQJnQemj08H/m8rir/wXRdGAN/f6r/A/7fTaPpNaEgQvHp73tlhHPcvAUSS7s47YHDBHnjgCxwQS4qABaGvBPhGoNsr2rylQe97hUSnJoUo2/GVPz0OUz7g1OYrLpxowKUV0bjFBA67YYmdWNBlBDe0+Yp7dekgZh8SrsmUjpCBLw8hTbJYWvGSJUqSRyBeHkwOQrIMucQyZcjkCZMpTRyNeDlyJa8+ywaNFxoqKmizsWk2o2fXH0AAE8BRo89OfxiXKUuxnKdkbdBQ8oAN1Qzi55AwIJNjZ1PEi0UDYfLrbJJMOadMLjTP5cmSyx8KlSh593n5YniJlSkdymFR9IlRV6YS2S7i0YBQ+dH8r59ZOwAAAA==) format("woff2")}
 .card{fill:#F2F8F0;stroke:#C4DCC0;stroke-width:1.75;stroke-opacity:1}
 .bm{fill:none;stroke:#7A5200;stroke-width:3;stroke-linecap:round;stroke-dasharray:16 84;animation:bm 5.5s linear infinite}
 .no{font:700 28px JM,monospace;fill:#4B614D}
 .sy{font:500 66px JM,monospace;fill:#2E7D00}
 .nm{font:700 30px JM,monospace;fill:#132215}
-.wr{animation:pt .48s cubic-bezier(0.23,1,0.32,1) both;animation-delay:0.39s;transform-origin:167.5px 112px}
+.aw{font:700 22px JM,monospace;fill:#7A5200}
+.wr{animation:pt .48s cubic-bezier(0.23,1,0.32,1) both;animation-delay:0.39s;transform-origin:167.5px 117px}
 @keyframes pt{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
 @keyframes bm{from{stroke-dashoffset:0}to{stroke-dashoffset:-100}}
 @media(prefers-reduced-motion:reduce){.wr,.bm{animation:none!important}.bm{stroke-dashoffset:12}}
 </style>
 <g class="wr">
-<rect class="card" x="16.5" y="1.5" width="302" height="221" rx="12"/>
+<rect class="card" x="16.5" y="1.5" width="302" height="231" rx="12"/>
 
 <text class="no" x="33" y="44">08</text>
-<text class="sy" x="167.5" y="128" text-anchor="middle">Ca</text>
-<text class="nm" x="167.5" y="186" text-anchor="middle">Chai Adda</text>
+<text class="sy" x="167.5" y="118" text-anchor="middle">Ca</text>
+<text class="nm" x="167.5" y="168" text-anchor="middle">Chai Adda</text>
+
 </g>
 </svg>

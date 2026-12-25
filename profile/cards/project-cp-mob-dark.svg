@@ -1,20 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 224" width="320" height="224" role="img" aria-label="07 CampusPulse">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 234" width="320" height="234" role="img" aria-label="07 CampusPulse">
 <style>@font-face{font-family:JM;font-weight:500;src:url(data:font/woff2;base64,d09GMgABAAAAAAVUABAAAAAACaQAAAT6AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAfBEICogAhlQLGgABNgIkAxoEIAWEKAcgDAcbyAdRVHFyyf5QwI0hdIbWLQoINVObxltKjBO2+I1WGa+emDvaIamqqA+hHywoWCyriBwQXvVr8P/9XHXu+0lP9/tDSwQOWCGpGVYLNrFptUCKJAAKDeSWy/e6gfm3s/5CDuSXQSDNJF4A3VbpTurOFVhdR7ZXdOfqCHJ3v0IIOOMw5IxbmATevNzgUskfhnX4YaYZt/PfvzH/YQGmztH/CnQepUm4AeBuVAXyFYLL/8KyTEAwmbic/u8KA9oggWUZdtGYv7W1bE8aCyjQPF6DNoVhGGUFHlBggWCg2KC7YE06uxME1AMAhiFSRJkKQoAz2riateu37qCZBKAfAAhwpqKpfXm1t2WOddMJADIusT2qaQAr5hCALcFyHUIUAjCoUKmKv3pzBfBWsZJ6niL0BGe8msvHYlPtYLwGhChjwGC1wGS1J1tajwlo60c71YQYrJ6AMDUDAAEGoFQ1QO+xPQDAgAAMVoeAweppBRiqWx0l5pNDuGXkzJi3ZOUD7rDpd/E35XXfNZddcsE5ZxO2glA/XQjquXQ4wABA2wG6CwASAECYD8jUA+EW489qaBkTR71r+vBO7sDezvbK0eOPnxRy+zlW9Uc8F14wLOOxKhUz9SGml7rZ524h9FnlxvbtPP4ocEeMAnWi4Q6bgLl8FhCx6wOhKycZJ4zJQTtYbXRU9Mj9JNIKBaEG5ttdDUn2xEiQRoLh+Tts7MJJrXnIJy9GcieIcHr+ycDb3MJohgdAX30nyWCiLhobT+GYTpW/S4MfudZBiHb6np52kx1LAsoR/tGtECXXT12UYXQHg2R04LvQMr27eKL8s3d/yO7Y0QpfDQzzWtCsSJaGUFiWmn4LFMXFsiQ8rXwolz+r1ymeV8seKaYhWQoXA/+3f0OrVIEhsBIvSE1HpKOj5TCsUMKQ4gjUBLGww1kMx0+JuQti7h1Xe7OvhmLYAhZYL+V6+zQxI9ursqp45hOsDsbMKpgFyUqkKX0VWpLMShAUl0iTEObnaV+186pzHW225p1ASBo1pFJqIO3ID2BrkY3BsonezNh4MUEydRWjO2rs/14OZXEFBu0i7Sdvtlhp119JX5m6NDLSJXquEG6PjuzbDwy2P/ja0TZUhNxW1IfNps/oZ8fdIgXisULFkdq9c7N1vKmqqq5LxU8UVcUTMDz1HqoI1k6rupls4RCR8HQxenWE2WzHvBlaMO9s1Gn5i2gq/zJpMrFibpv2tFtc+VAepPCVRTw6HVWeF0tuKqed8NVFkDFkpfI0pINlqZzUYNxoExusg07aqQCNK2BErpN3rMIukn8LJ02Mk8aza0+QwVVw4n+l8lK39ixQAgACbGnyuW3N4abV/5vrwj/g+xqnk9P3vP861NoOf6CEASD4dbR32hfewwOooSJ0/kxRbn4aThPU/Jy8rIxqgHpOKfNQCem8gAGRQkBJBXjpxyoXM92TG41clwdWmm9P3uUpIwVlJabjZQnqmWiDKToUbEKdaJ6/KWwzZ0bGLItlGdNKcA45WSUrZoTklBQULbPKWQZblFEya4nDnFlzuOBgkFh8gUvPEojwiAgJ59FRs4KpyYFeomAPm5axiMARQmVCPWLOvA2LCoQJRAStdib8JzDXAKlZbovmlOXgqLMgK5YVzVkEohgkqeV/v1yFj6+g9Jq+AsODG7gXn0G/fNWDTHVUmvVHBCBSn4avDwA=) format("woff2")}@font-face{font-family:JM;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAUkABAAAAAACaQAAATLAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAfBEICogAhkwLGgABNgIkAxoEIAWEJgcgDAcbvgfILgdsYxh2hzjpKFKjbMNUnuVaDvtDltK4ePj/Nf/d506SldxJPhErAirjxM4r2rLqqgcWpq66LIndh/n06icnKskSWYC57GSl5L5dfpfg6+Wio1r2f5l/4f9/nH9fmpKYlOwSXAJZEoC089Pm0z80of8BtGH3lxr5vP5IGsv3x/3URQvlw6XQDHezqKKwSOs43018HolNH2SBaxz4gCY6tw3bRrTRPR3H54UIdAFJEppCW0cIZBMMQTZvNTpBnQbcEQSyWWZUdLzbcQ/J5EALDBnWSMfTF9Ak1UkQsIvNj7M2QgYkOmzBsHTnRgC8A0uwxc3be/QtYsEUgLz9OpFmpU+YclAxT5EwAqFmZDx+LcEg+PZyZmSwMEKVQkgxBEAgQbTSFyAdB9IfIKHACJWCSUivA0ZpU6llCS4lKxKUVVDGXlHcREDIfAq3t/Wmq6WipCBfsPlC3NFglC6kYwBDgTgExHsANAAhUVTIA1Rxjim9+onlQG6dM6ZleVhHS1PnQn08RtE/ncqBw0Hu/+HrH0jVL2HgH5XVfl82a8WJP+dUmOJ2Uz4ywYT6IrOM/he+/mDksdtAypHnV3vnwAlFrteqz4UJ4dE1q+udXRLbqVjH61hv81E5eo1qU5bKpueZ0/+fzbes7IuFplz0p7ke644MwZyke5tXH9Hc7BIY+EfLWqrf1amTyouLMnUX/e2qo+92LR5BdeTXljllrlqsPHI5Nb6nDxXlyaVxm/3DiEuW/dF65QPFuept9HfGf9qo1uXdWY6e04vriesYL6qQKHmRBEZoaIwfUe7FIIqyqBTdQlEa3SvnkzQGTF/vPVxhTKUUwTRXt9V3Iqb6s3zF7xWPgX+4Ixd8RlvaQ52QzhEtzzvMO+v2PBmIQCbmZndEuwRin2Y8hCvwReUx4TczZhvBUoe4hvOi8pN2XTSOE2o6d1jKMSvYyV0QpXc1b33K2aka4Qc5nD387l+h0uxfXLbid2cPiudGJkauBwGbReu7kZXV80trGrF14nmy4iIqNMiv+Jrs53p7znDe8jY5z/b2Zkka7H7/mrox9Ogf1kMdVDF61iYK21CeKv8iykfc4mD1MnXNg51UHVtb9aInlcdBT1t6ZhYjRvf0/5+1YOX15In7+5twZ7rHduhNcSecCWZtlZufnb7Dm7WYGxkacBH1F3qndxusGW8KLHaSjzPQvceF89ZWtbhrjxvuYBpMmmtGHKkQKHgk7tFo6Vw2kcY+L1u38XmFnrr8y4lbRkZQ96pwcBlz5Ref/dZjtwMgkFY19ucybxm84X9sUfwE3/y9W4Vvrl/9swkpUPwitCQQvDamdLyDdGIfCPt7RTrOT8uEhzAIY6JkoCKCoOtVaPsAWpP2KySUaihEo4Mv4McMwgSvIGn7AgqrHIWGWaLQNA7BbJlhgiXoGgUtbV/AYF35NxqiAQflZZFydBikjCSKB5QUl8DQgxgKJaSknDKTvJy8ZQp5GTFuUElZUl7OmA0rNqxbn2gc44Sx4qGDF9JTEG4ox9UvX6iUV7BD6SqSg2nXPPcYZwUFazmg26rEQykQNTVTjsVIyF/XO2ZuSS3z2mcKrFoVl+xMZW1aQT1vp9UNul29YmBeJVu0O9kAhORP0J2t8SI=) format("woff2")}
 .card{fill:#0B140C;stroke:#1E361B;stroke-width:1.75;stroke-opacity:1}
 .bm{fill:none;stroke:#E3B341;stroke-width:3;stroke-linecap:round;stroke-dasharray:16 84;animation:bm 5.5s linear infinite}
 .no{font:700 28px JM,monospace;fill:#8BA38C}
 .sy{font:500 66px JM,monospace;fill:#7FFF00}
 .nm{font:700 30px JM,monospace;fill:#EEF7EC}
-.wr{animation:pt .48s cubic-bezier(0.23,1,0.32,1) both;animation-delay:0.33s;transform-origin:162.5px 112px}
+.aw{font:700 22px JM,monospace;fill:#E3B341}
+.wr{animation:pt .48s cubic-bezier(0.23,1,0.32,1) both;animation-delay:0.33s;transform-origin:162.5px 117px}
 @keyframes pt{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
 @keyframes bm{from{stroke-dashoffset:0}to{stroke-dashoffset:-100}}
 @media(prefers-reduced-motion:reduce){.wr,.bm{animation:none!important}.bm{stroke-dashoffset:12}}
 </style>
 <g class="wr">
-<rect class="card" x="11.5" y="1.5" width="302" height="221" rx="12"/>
+<rect class="card" x="11.5" y="1.5" width="302" height="231" rx="12"/>
 
 <text class="no" x="28" y="44">07</text>
-<text class="sy" x="162.5" y="128" text-anchor="middle">Cp</text>
-<text class="nm" x="162.5" y="186" text-anchor="middle">CampusPulse</text>
+<text class="sy" x="162.5" y="118" text-anchor="middle">Cp</text>
+<text class="nm" x="162.5" y="168" text-anchor="middle">CampusPulse</text>
+
 </g>
 </svg>
