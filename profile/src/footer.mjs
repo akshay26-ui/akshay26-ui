@@ -1,5 +1,5 @@
 import { dims, motion, palette, type } from "./tokens.mjs";
-import { fontCss, loopOp, save } from "./util.mjs";
+import { fontCss, save } from "./util.mjs";
 
 const heart = [
   "011000110",
@@ -17,19 +17,16 @@ export const renderFooter = async (mode) => {
   const fcss = await fontCss("Dil Se Developer", [700]);
   const size = 7;
   const pitch = size + dims.gap;
-  const hx = 582;
-  const hy = 20;
+  const hw = heart[0].length * pitch - dims.gap;
+  const hh = heart.length * pitch - dims.gap;
+  const hx = Math.round((dims.full - hw) / 2);
+  const hy = Math.round((110 - hh) / 2);
   const sqs = [];
-  const anims = [];
-  let k = 0;
   for (let r = 0; r < heart.length; r++) {
     for (let c = 0; c < heart[r].length; c++) {
       if (heart[r][c] !== "1") continue;
-      const lv = r < 2 ? 3 : r < 5 ? 2 : 1;
-      const s = 4 + k * 0.5;
-      anims.push(loopOp(`h${k}`, s, s + 4, 88, 95, "opacity:0;transform:scale(0.6)", "opacity:1;transform:scale(1)") + `.h${k}{animation:h${k} 12s ${motion.ease} infinite;transform-box:fill-box;transform-origin:center}`);
-      sqs.push(`<rect class="h${k}" x="${hx + c * pitch}" y="${hy + r * pitch}" width="${size}" height="${size}" rx="1.5" fill="${pal.greens[lv]}"/>`);
-      k++;
+      const lv = r < 2 ? 2 : r < 5 ? 1 : 0;
+      sqs.push(`<rect x="${hx + c * pitch}" y="${hy + r * pitch}" width="${size}" height="${size}" rx="1.5" fill="${pal.heart[lv]}"/>`);
     }
   }
 
@@ -39,13 +36,14 @@ export const renderFooter = async (mode) => {
 <style>${fcss}
 .card{fill:${pal.card};stroke:${pal.border};stroke-width:2}
 .tx{font:700 ${type.title}px JM,monospace;fill:${pal.text}}
-${anims.join("")}
-@media(prefers-reduced-motion:reduce){rect{animation:none!important}}
+.ht{animation:hb 2.2s ${motion.ease} infinite;transform-origin:${dims.full / 2}px 55px}
+@keyframes hb{0%,56%,100%{transform:scale(1)}64%{transform:scale(1.08)}72%{transform:scale(.99)}80%{transform:scale(1.05)}88%{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.ht{animation:none!important}}
 </style>
 <rect class="card" x="1" y="1" width="${dims.full - 2}" height="108" rx="${dims.cardRadius}"/>
-<text class="tx" x="556" y="64" text-anchor="end">Dil Se</text>
-${sqs.join("")}
-<text class="tx" x="688" y="64">Developer</text>
+<text class="tx" x="${hx - 24}" y="63" text-anchor="end">Dil Se</text>
+<g class="ht">${sqs.join("")}</g>
+<text class="tx" x="${hx + hw + 24}" y="63">Developer</text>
 </svg>`
   );
 };

@@ -1,21 +1,30 @@
 import { dims, motion, palette, type } from "./tokens.mjs";
 import { chrome, esc, fontCss, save } from "./util.mjs";
 
+const pxCluster = (pal, x, y, seed = 0) => {
+  const on = seed % 2 === 0
+    ? [[0, 0], [1, 0], [2, 0], [1, 1], [2, 1], [2, 2]]
+    : [[1, 0], [2, 0], [0, 1], [2, 1], [1, 2], [2, 2]];
+  return `<g opacity="0.16">${on.map(([c, r]) =>
+    `<rect x="${x + c * 9}" y="${y + r * 9}" width="7" height="7" rx="1.5" fill="${pal.greens[3]}"/>`
+  ).join("")}</g>`;
+};
+
 export const renderProjectHeading = async (mode, cfg) => {
   const pal = palette[mode];
   const count = cfg.projects.length;
-  const sub = `${count} builds`;
+  const sub = `ls ~/projects | head -n ${count}`;
   const fcss = await fontCss(`projects${sub}`, [400, 700]);
   save(
     `project-heading-${mode}`,
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${dims.full} 68" width="${dims.full}" height="68" role="img" aria-label="Projects — ${sub}">
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${dims.full} 60" width="${dims.full}" height="60" role="img" aria-label="Projects — ${sub}">
 <style>${fcss}
 .card{fill:${pal.card};stroke:${pal.border};stroke-width:2}
 .lb{font:700 ${type.title}px JM,monospace;fill:${pal.text}}
 .cm{font:400 ${type.meta}px JM,monospace;fill:${pal.muted}}
 </style>
-<rect class="card" x="1" y="1" width="${dims.full - 2}" height="66" rx="${dims.cardRadius}"/>
-${chrome(pal, "projects", sub, 32, 24, 214)}
+<rect class="card" x="1" y="1" width="${dims.full - 2}" height="58" rx="${dims.cardRadius}"/>
+${chrome(pal, "projects", sub, 30, 21, 198)}
 </svg>`
   );
 };
@@ -27,41 +36,42 @@ export const renderProject = async (mode, p, i) => {
   const col = i % 4;
   const cx = (col * dims.gutter) / 4;
   const mid = cx + cw / 2;
-  const h = 286;
+  const h = 224;
   const num = String(i + 1).padStart(2, "0");
-  const tag = (p.tag || "").slice(0, 8);
+  const topRight = (p.tag || "").slice(0, 8);
   const tools = (p.tools || []).slice(0, 2).join(" · ");
-  const mark = p.type === "team" ? "team" : p.type === "contribution" ? "contribution" : "";
-  const fcss = await fontCss(`${num}${tag}${p.symbol}${p.name}${tools}${mark}`, [400, 700]);
-  const bd = p.award ? pal.award : pal.border;
-  const sw = p.award ? 3 : 2;
-  const delay = (i * 0.06).toFixed(2);
-  const markEl = mark ? `<text class="mk" x="${mid}" y="171" text-anchor="middle">${esc(mark)}</text>` : "";
+  const fcss = await fontCss(`${num}${topRight}${p.symbol}${p.name}${tools}`, [400, 500, 700]);
+  const delay = (i * 0.055).toFixed(2);
+  const trEl = `<text class="tg" x="${cx + cw - 20}" y="34" text-anchor="end">${esc(topRight)}</text>`;
+  const beamEl = p.award
+    ? `<rect class="bm" x="${cx + 1.5}" y="1.5" width="${cw - 3}" height="${h - 3}" rx="${dims.cardRadius}" pathLength="100"/>`
+    : "";
 
   save(
     `project-${p.symbol.toLowerCase()}-${mode}`,
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${vbW} ${h}" width="${vbW}" height="${h}" role="img" aria-label="${num} ${esc(p.name)} — ${esc(tag)}${mark ? `, ${mark}` : ""} (${esc(tools)})">
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${vbW} ${h}" width="${vbW}" height="${h}" role="img" aria-label="${num} ${esc(p.name)} — ${esc(topRight)} (${esc(tools)})">
 <style>${fcss}
-.card{fill:${pal.card};stroke:${bd};stroke-width:${sw}}
-.no{font:700 22px JM,monospace;fill:${pal.muted}}
-.tg{font:700 22px JM,monospace;fill:${pal.muted}}
-.sy{font:700 ${type.symbol}px JM,monospace;fill:${pal.greens[3]}}
-.mk{font:400 ${type.caption}px JM,monospace;fill:${pal.muted}}
-.nm{font:700 ${type.projectName}px JM,monospace;fill:${pal.text}}
-.tl{font:400 ${type.caption}px JM,monospace;fill:${pal.muted}}
-.wr{animation:pt .5s ${motion.ease} both;animation-delay:${delay}s;transform-origin:${mid}px ${h / 2}px}
-@keyframes pt{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
-@media(prefers-reduced-motion:reduce){.wr{animation:none!important}}
+.card{fill:${pal.card};stroke:${p.award ? pal.award : pal.border};stroke-width:${p.award ? 1.5 : 1.75};stroke-opacity:${p.award ? ".5" : "1"}}
+.bm{fill:none;stroke:${pal.award};stroke-width:2.5;stroke-linecap:round;stroke-dasharray:16 84;animation:bm 5.5s linear infinite}
+.no{font:500 16px JM,monospace;fill:${pal.muted}}
+.tg{font:500 16px JM,monospace;fill:${pal.muted}}
+.sy{font:500 54px JM,monospace;fill:${pal.greens[3]}}
+.nm{font:700 22px JM,monospace;fill:${pal.text}}
+.tl{font:400 15.5px JM,monospace;fill:${pal.muted}}
+.wr{animation:pt .48s ${motion.ease} both;animation-delay:${delay}s;transform-origin:${mid}px ${h / 2}px}
+@keyframes pt{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes bm{from{stroke-dashoffset:0}to{stroke-dashoffset:-100}}
+@media(prefers-reduced-motion:reduce){.wr,.bm{animation:none!important}.bm{stroke-dashoffset:12}}
 </style>
 <g class="wr">
 <rect class="card" x="${cx + 1.5}" y="1.5" width="${cw - 3}" height="${h - 3}" rx="${dims.cardRadius}"/>
-<text class="no" x="${cx + 18}" y="36">${num}</text>
-<text class="tg" x="${cx + cw - 18}" y="36" text-anchor="end">${esc(tag)}</text>
-<text class="sy" x="${mid}" y="124" text-anchor="middle">${esc(p.symbol)}</text>
-${markEl ? `<text class="mk" x="${mid}" y="176" text-anchor="middle">${esc(mark)}</text>` : ""}
-<text class="nm" x="${mid}" y="212" text-anchor="middle">${esc(p.name)}</text>
-<line x1="${cx + 18}" y1="228" x2="${cx + cw - 18}" y2="228" stroke="${pal.tileBorder}" stroke-width="1.5"/>
-<text class="tl" x="${mid}" y="258" text-anchor="middle">${esc(tools)}</text>
+${beamEl}
+${pxCluster(pal, cx + cw - 42, h - 40, i)}
+<text class="no" x="${cx + 22}" y="34">${num}</text>
+${trEl}
+<text class="sy" x="${mid}" y="114" text-anchor="middle">${esc(p.symbol)}</text>
+<text class="nm" x="${mid}" y="158" text-anchor="middle">${esc(p.name)}</text>
+<text class="tl" x="${mid}" y="190" text-anchor="middle">${esc(tools)}</text>
 </g>
 </svg>`
   );
@@ -74,30 +84,34 @@ export const renderProjectMob = async (mode, p, i) => {
   const col = i % 4;
   const cx = (col * dims.gutter) / 4;
   const mid = cx + cw / 2;
-  const h = 286;
+  const h = 224;
   const num = String(i + 1).padStart(2, "0");
-  const fcss = await fontCss(`${num}${p.symbol}${p.name}`, [700]);
-  const bd = p.award ? pal.award : pal.border;
-  const sw = p.award ? 3 : 2;
-  const delay = (i * 0.06).toFixed(2);
+  const fcss = await fontCss(`${num}${p.symbol}${p.name}`, [500, 700]);
+  const delay = (i * 0.055).toFixed(2);
+  const beamEl = p.award
+    ? `<rect class="bm" x="${cx + 1.5}" y="1.5" width="${cw - 3}" height="${h - 3}" rx="${dims.cardRadius}" pathLength="100"/>`
+    : "";
 
   save(
     `project-${p.symbol.toLowerCase()}-mob-${mode}`,
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${vbW} ${h}" width="${vbW}" height="${h}" role="img" aria-label="${num} ${esc(p.name)}">
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${vbW} ${h}" width="${vbW}" height="${h}" role="img" aria-label="${num} ${esc(p.name)}${p.award ? " — 3rd place · IIT Roorkee" : ""}">
 <style>${fcss}
-.card{fill:${pal.card};stroke:${bd};stroke-width:${sw}}
-.no{font:700 34px JM,monospace;fill:${pal.muted}}
-.sy{font:700 118px JM,monospace;fill:${pal.greens[3]}}
-.nm{font:700 36px JM,monospace;fill:${pal.text}}
-.wr{animation:pt .5s ${motion.ease} both;animation-delay:${delay}s;transform-origin:${mid}px ${h / 2}px}
-@keyframes pt{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
-@media(prefers-reduced-motion:reduce){.wr{animation:none!important}}
+.card{fill:${pal.card};stroke:${p.award ? pal.award : pal.border};stroke-width:${p.award ? 1.5 : 1.75};stroke-opacity:${p.award ? ".5" : "1"}}
+.bm{fill:none;stroke:${pal.award};stroke-width:3;stroke-linecap:round;stroke-dasharray:16 84;animation:bm 5.5s linear infinite}
+.no{font:700 28px JM,monospace;fill:${pal.muted}}
+.sy{font:500 66px JM,monospace;fill:${pal.greens[3]}}
+.nm{font:700 30px JM,monospace;fill:${pal.text}}
+.wr{animation:pt .48s ${motion.ease} both;animation-delay:${delay}s;transform-origin:${mid}px ${h / 2}px}
+@keyframes pt{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes bm{from{stroke-dashoffset:0}to{stroke-dashoffset:-100}}
+@media(prefers-reduced-motion:reduce){.wr,.bm{animation:none!important}.bm{stroke-dashoffset:12}}
 </style>
 <g class="wr">
 <rect class="card" x="${cx + 1.5}" y="1.5" width="${cw - 3}" height="${h - 3}" rx="${dims.cardRadius}"/>
-<text class="no" x="${cx + 18}" y="46">${num}</text>
-<text class="sy" x="${mid}" y="168" text-anchor="middle">${esc(p.symbol)}</text>
-<text class="nm" x="${mid}" y="242" text-anchor="middle">${esc(p.name)}</text>
+${beamEl}
+<text class="no" x="${cx + 18}" y="44">${num}</text>
+<text class="sy" x="${mid}" y="128" text-anchor="middle">${esc(p.symbol)}</text>
+<text class="nm" x="${mid}" y="186" text-anchor="middle">${esc(p.name)}</text>
 </g>
 </svg>`
   );

@@ -2,6 +2,7 @@
   "user": {
     "username": "akshay26-ui",
     "headerName": "AKS",
+    "headerNames": ["AKS", "AKSHAY", "KUMAR", "SINGH"],
     "fullName": "Akshay Kumar Singh",
     "role": "Full-stack developer & UI/UX designer who ships at hackathons",
     "location": "Delhi, India",
@@ -145,18 +146,6 @@
       "description": "HPCL Productathon (IIT Roorkee E-Summit). AI-powered sales intelligence and lead prioritization platform using web scraping, tenders, and public market signals."
     },
     {
-      "symbol": "Ca",
-      "name": "Chai Adda",
-      "tag": "Food",
-      "type": "team",
-      "role": "Full-stack developer",
-      "firstCommit": "2026-04-22",
-      "tools": ["React", "Tailwind"],
-      "live": "https://chai-adda-solution.vercel.app",
-      "repo": "Chai-Adda-Solution",
-      "description": "Token-based campus food-hub ordering web app with React, Vite, Tailwind, GSAP, QR payment, and live order-status tracking."
-    },
-    {
       "symbol": "Rs",
       "name": "RishiSphere",
       "tag": "Events",
@@ -180,18 +169,6 @@
       "description": "Self-hostable visual workflow automation platform with React Flow, Express 5, Drizzle + PostgreSQL, BullMQ + Redis, and live Socket.IO execution logs."
     },
     {
-      "symbol": "Ir",
-      "name": "IndiaRun",
-      "tag": "AI",
-      "type": "team",
-      "role": "Frontend developer",
-      "firstCommit": "2026-07-01",
-      "tools": ["Next.js", "FastAPI"],
-      "live": "https://indiarun.vercel.app",
-      "repo": "indiarun",
-      "description": "6-stage AI product accelerator (Aura Agent) with Next.js, FastAPI, and PostgreSQL guiding founders from idea intake to competitor whitespace analysis."
-    },
-    {
       "symbol": "Ur",
       "name": "Udyog Radar",
       "tag": "B2B",
@@ -202,6 +179,18 @@
       "live": "https://nst-sharktank.vercel.app",
       "repo": "Udyog-Radar-SharkTank-NST",
       "description": "Next.js industrial intelligence platform that detects expansion signals and turns them into territory-ready sales opportunities."
+    },
+    {
+      "symbol": "Ir",
+      "name": "IndiaRun",
+      "tag": "AI",
+      "type": "team",
+      "role": "Frontend developer",
+      "firstCommit": "2026-07-01",
+      "tools": ["Next.js", "FastAPI"],
+      "live": "https://indiarun.vercel.app",
+      "repo": "indiarun",
+      "description": "6-stage AI product accelerator (Aura Agent) with Next.js, FastAPI, and PostgreSQL guiding founders from idea intake to competitor whitespace analysis."
     },
     {
       "symbol": "Cb",
@@ -223,8 +212,21 @@
       "role": "Frontend developer",
       "firstCommit": "2026-12-22",
       "tools": ["Next.js", "Express"],
+      "live": "https://swiggy-hackathon-sable.vercel.app",
       "repo": "swiggy_foodforthought",
       "description": "Full-stack campus group food-ordering monorepo with Next.js 16, Express 5, PostgreSQL, Drizzle ORM, Socket.IO, and shared Zod contracts."
+    },
+    {
+      "symbol": "Ca",
+      "name": "Chai Adda",
+      "tag": "Food",
+      "type": "team",
+      "role": "Full-stack developer",
+      "firstCommit": "2026-04-22",
+      "tools": ["React", "Tailwind"],
+      "live": "https://chai-adda-solution.vercel.app",
+      "repo": "Chai-Adda-Solution",
+      "description": "Token-based campus food-hub ordering web app with React, Vite, Tailwind, GSAP, QR payment, and live order-status tracking."
     }
   ],
   "extraProjects": [

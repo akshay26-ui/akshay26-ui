@@ -17,7 +17,7 @@ export const type = {
   meta: 18,
   caption: 20,
   projectName: 28,
-  symbol: 102,
+  symbol: 68,
   loc: 20
 };
 
@@ -42,7 +42,9 @@ export const palette = {
     greens: ["#1F3D00", "#3A7000", "#5CB800", "#7FFF00"],
     langShades: ["#7FFF00", "#5CB800", "#438500", "#3B7500", "#8BA38C"],
     snake: ["#D2A8FF", "#B366FF", "#9333EA", "#7E22CE", "#581C87"],
-    award: "#E3B341"
+    award: "#E3B341",
+    awardBg: "#241E0E",
+    heart: ["#B80F24", "#EF233C", "#FF4D5E"]
   },
   light: {
     card: "#F2F8F0",
@@ -57,6 +59,8 @@ export const palette = {
     greens: ["#D4F2B8", "#9EDB6A", "#4FA81C", "#2E7D00"],
     langShades: ["#184200", "#2E7D00", "#3E8715", "#489919", "#4B614D"],
     snake: ["#5B21B6", "#7C3AED", "#8B5CF6", "#A78BFA", "#C4B5FD"],
-    award: "#9A6700"
+    award: "#7A5200",
+    awardBg: "#F7F0DC",
+    heart: ["#9E0B1A", "#D62828", "#E63946"]
   }
 };

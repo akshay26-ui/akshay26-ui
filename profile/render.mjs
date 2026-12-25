@@ -17,12 +17,13 @@ const cfg = JSON.parse(fs.readFileSync(path.join(root, "profile/config.json"), "
 const args = process.argv.slice(2);
 const strict = args.includes("--strict");
 const headerOnly = args.includes("--header-only");
+const keepActivity = args.includes("--keep-activity");
 const stillsArg = args.find((a) => a.startsWith("--stills="));
 const stillsDir = stillsArg ? stillsArg.slice(9) : null;
 
 const main = async () => {
-  const data = loadData(cfg, strict);
-  if (!headerOnly) {
+  const data = keepActivity ? { sample: false } : loadData(cfg, strict);
+  if (!headerOnly && !keepActivity) {
     fs.rmSync(outDir, { recursive: true, force: true });
     fs.mkdirSync(outDir, { recursive: true });
   }
@@ -41,9 +42,11 @@ const main = async () => {
       await renderProject(mode, cfg.projects[i], i);
       await renderProjectMob(mode, cfg.projects[i], i);
     }
-    await renderStats(mode, data, cfg);
-    await renderLanguages(mode, data, cfg);
-    await renderStreak(mode, data);
+    if (!keepActivity) {
+      await renderStats(mode, data, cfg);
+      await renderLanguages(mode, data, cfg);
+      await renderStreak(mode, data);
+    }
     for (let i = 0; i < cfg.links.length; i++) await renderLink(mode, cfg.links[i], i);
     await renderFooter(mode);
   }
@@ -51,7 +54,7 @@ const main = async () => {
     writeReadme(cfg);
     writePreview(cfg);
     const files = fs.readdirSync(outDir).filter((f) => f.endsWith(".svg"));
-    console.log(`Rendered ${files.length} SVGs (${data.sample ? "Sample data" : "real data"}) and wrote README.md`);
+    console.log(`Rendered ${files.length} SVGs (${keepActivity ? "kept activity SVGs" : data.sample ? "Sample data" : "real data"}) and wrote README.md`);
   }
 };
 

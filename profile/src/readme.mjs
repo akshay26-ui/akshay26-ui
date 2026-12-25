@@ -17,7 +17,8 @@ export const writeReadme = (cfg) => {
         .map((p, k) => {
           const href = p.live || `https://github.com/${cfg.user.username}/${p.repo}`;
           const num = String(i + k + 1).padStart(2, "0");
-          return `<a href="${href}">${picMob(`project-${p.symbol.toLowerCase()}`, `${num} ${p.name} — ${p.tag}`, "25%", ' align="top"')}</a>`;
+          const altTag = p.award ? "3rd place · IIT Roorkee" : p.tag;
+          return `<a href="${href}">${picMob(`project-${p.symbol.toLowerCase()}`, `${num} ${p.name} — ${altTag}`, "25%", ' align="top"')}</a>`;
         })
         .join("")}</p>`
     );
@@ -50,7 +51,7 @@ export const writeReadme = (cfg) => {
 
 <p align="center">${picMob("stack", `Tech stack — ${cfg.stack.reduce((s, g) => s + g.tools.length, 0)} tools`, "100%")}</p>
 
-<p align="center">${pic("project-heading", `Projects — ${cfg.projects.length} builds`, "100%")}</p>
+<p align="center">${pic("project-heading", `Projects — ls ~/projects | head -n ${cfg.projects.length}`, "100%")}</p>
 
 ${projRows.join("\n\n")}
 
