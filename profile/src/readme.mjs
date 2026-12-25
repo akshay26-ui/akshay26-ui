@@ -66,6 +66,8 @@ ${detailsList}
 
 <p align="center">${pic("streak", "Contribution streak", "100%")}</p>
 
+<p align="center">${picMob("garden", "Procedural git garden — L-system bonsai and isometric commit skyline", "100%")}</p>
+
 <p align="center">${links}</p>
 
 <p align="center">${pic("footer", "Dil Se Developer", "100%")}</p>

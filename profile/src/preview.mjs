@@ -39,6 +39,7 @@ ${img("project-heading", "100%")}
 ${pRows.join("\n")}
 <div class="flush">${img("stats", "50%")}${img("languages", "50%")}</div>
 ${img("streak", "100%")}
+${imgMob("garden", "100%")}
 ${lRow}
 ${img("footer", "100%")}
 </main></body></html>`;

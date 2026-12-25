@@ -8,6 +8,7 @@ import { renderProject, renderProjectHeading, renderProjectMob } from "./src/pro
 import { renderStats } from "./src/stats.mjs";
 import { renderLanguages } from "./src/languages.mjs";
 import { renderStreak } from "./src/streak.mjs";
+import { renderGarden, renderGardenMob } from "./src/garden.mjs";
 import { renderLink } from "./src/links.mjs";
 import { renderFooter } from "./src/footer.mjs";
 import { writeReadme } from "./src/readme.mjs";
@@ -46,6 +47,12 @@ const main = async () => {
       await renderStats(mode, data, cfg);
       await renderLanguages(mode, data, cfg);
       await renderStreak(mode, data);
+      await renderGarden(mode, data, cfg);
+      await renderGardenMob(mode, data, cfg);
+    } else if (!fs.existsSync(path.join(outDir, `garden-${mode}.svg`)) || args.includes("--render-garden")) {
+      const gData = loadData(cfg, false);
+      await renderGarden(mode, gData, cfg);
+      await renderGardenMob(mode, gData, cfg);
     }
     for (let i = 0; i < cfg.links.length; i++) await renderLink(mode, cfg.links[i], i);
     await renderFooter(mode);

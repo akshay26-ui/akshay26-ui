@@ -3,7 +3,7 @@ import path from "node:path";
 import { dims, palette, type } from "./tokens.mjs";
 import { chrome, esc, fontCss, loadIcon, logosDir, save } from "./util.mjs";
 
-const loopS = 8.4;
+const loopS = 7.2;
 
 const aksPath = (name) => {
   const raw = fs.readFileSync(path.join(logosDir, `${name}.svg`), "utf8");
@@ -70,20 +70,9 @@ const assignBacks = (coords) => {
   return chosen;
 };
 
-// Spread tiles into 6 balanced, spatially mixed waves across the 8.4s cycle (never all flipping at once)
-const assignWaves = (coords, backs) => {
-  const order = coords
-    .map((rc, i) => ({ i, v: backs[i], key: ((rc[0] * 3 + rc[1] * 5 + backs[i] * 2) % 11) * 100 + rc[0] * 7 + rc[1] }))
-    .sort((a, b) => a.key - b.key);
-  const delays = new Array(coords.length).fill(0);
-  const nWaves = 6;
-  const step = loopS / nWaves;
-  for (let pos = 0; pos < order.length; pos++) {
-    const w = pos % nWaves;
-    const micro = Math.floor(pos / nWaves) * 0.14;
-    delays[order[pos].i] = +(0.18 + w * step + micro).toFixed(2);
-  }
-  return delays;
+// Crisp top-left -> bottom-right diagonal wave so flips move in one intentional sweep
+const assignWaves = (coords) => {
+  return coords.map(([r, c]) => +(0.2 + (r + c) * 0.28).toFixed(2));
 };
 
 const markNames = ["circle", "hex", "ring"];
@@ -159,7 +148,7 @@ export const renderStackMob = async (mode, cfg) => {
   const h = y - rowGap + 24;
 
   const backs = assignBacks(coords);
-  const delays = assignWaves(coords, backs);
+  const delays = assignWaves(coords);
   const rows = [...lines];
   const origs = [];
 
@@ -244,7 +233,7 @@ export const renderStack = async (mode, cfg) => {
   const h = y + 18;
 
   const backs = assignBacks(coords);
-  const delays = assignWaves(coords, backs);
+  const delays = assignWaves(coords);
   const rows = [...lines];
   const origs = [];
 
